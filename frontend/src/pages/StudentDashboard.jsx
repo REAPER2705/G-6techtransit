@@ -11,7 +11,7 @@ import { useSocket } from '../hooks/useSocket';
 import { api } from '../utils/api';
 import { formatETA, computeFallbackETA } from '../utils/etaUtils';
 import { useAuth } from '../hooks/useAuth';
-import TrackMateLoader from '../components/TrackMateLoader';
+import AcropolisLoader from '../components/AcropolisLoader';
 
 const TOKEN_KEY = 'tm_token';
 const NOTIFICATION_PREF_KEY = 'tm_student_notifications';

@@ -82,7 +82,7 @@ app.get('/ping', (_req, res) => {
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>TrackMate — Status</title>
+<title>Acropolis Bus System — Status</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0a0e1a;color:#e2e8f0;overflow:hidden}
@@ -111,7 +111,7 @@ body{min-height:100vh;display:flex;align-items:center;justify-content:center;fon
 <body>
 <div class="bg"><span></span><span></span><span></span></div>
 <div class="card">
-  <div class="logo">TrackMate<span>System Status</span></div>
+  <div class="logo">Acropolis Bus System<span>System Status</span></div>
   <div class="pulse-wrap"><div class="pulse"></div><div class="status">All Systems Operational</div></div>
   <div class="stats">
     <div class="stat"><div class="stat-label">Uptime</div><div class="stat-value orange">${uptime}</div></div>
@@ -119,14 +119,14 @@ body{min-height:100vh;display:flex;align-items:center;justify-content:center;fon
     <div class="stat"><div class="stat-label">Server</div><div class="stat-value">Render</div></div>
     <div class="stat"><div class="stat-label">Checked</div><div class="stat-value">${new Date().toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit' })}</div></div>
   </div>
-  <div class="foot">Monitored by UptimeRobot &middot; <a href="https://trackmaterce.onrender.com" target="_blank">Go to TrackMate</a></div>
+  <div class="foot">Monitored by UptimeRobot &middot; <a href="#" target="_blank">Go to Dashboard</a></div>
 </div>
 </body>
 </html>`);
 });
 
 app.get('/', (_req, res) => {
-  res.json({ message: 'TrackMate backend is running' });
+  res.json({ message: 'Acropolis Bus System backend is running' });
 });
 
 // Global error handler - must be last middleware
@@ -189,7 +189,7 @@ const start = async () => {
   await ensureDefaultAccounts();
   server.listen(PORT, '0.0.0.0', () => {
     if (process.env.NODE_ENV !== 'production') {
-      console.log(`🚍 TrackMate backend listening on port ${PORT}`);
+      console.log(`🚍 Acropolis Bus System backend listening on port ${PORT}`);
     }
   });
 };

@@ -8,7 +8,7 @@ import {
   AlertTriangle, RefreshCw, Trash2, ChevronRight, Activity, Octagon, Map, Download
 } from 'lucide-react';
 import AdminMap from '../components/AdminMap';
-import TrackMateLoader from '../components/TrackMateLoader';
+import AcropolisLoader from '../components/AcropolisLoader';
 import CampusBusGraphic from '../components/CampusBusGraphic';
 
 // ===== COMPONENTS =====
