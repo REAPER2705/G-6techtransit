@@ -160,7 +160,7 @@ const AdminDashboard = () => {
 
   // Loading
   if (loading) {
-    return <TrackMateLoader message="Loading dashboard..." />;
+    return <AcropolisLoader message="Loading dashboard..." />;
   }
 
   // Error

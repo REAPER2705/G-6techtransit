@@ -550,7 +550,7 @@ const StudentDashboard = () => {
 
   // Loading state
   if (loading) {
-    return <TrackMateLoader message="Loading your dashboard..." />;
+    return <AcropolisLoader message="Loading your dashboard..." />;
   }
 
   // Error state

@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import toast from 'react-hot-toast';
 import Papa from 'papaparse';
 import { api } from '../utils/api';
@@ -604,7 +604,7 @@ const ManageStudents = () => {
 
         {/* Students Grid */}
         {loading ? (
-          <TrackMateLoader compact message="Loading students..." />
+          <AcropolisLoader compact message="Loading students..." />
         ) : filteredStudents.length > 0 ? (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {filteredStudents.map((student) => (

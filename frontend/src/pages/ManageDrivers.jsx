@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import toast from 'react-hot-toast';
 import { api } from '../utils/api';
 import Drawer from '../components/Drawer';
@@ -428,7 +428,7 @@ const ManageDrivers = () => {
 
         {/* Drivers Grid */}
         {loading ? (
-          <TrackMateLoader compact message="Loading drivers..." />
+          <AcropolisLoader compact message="Loading drivers..." />
         ) : filteredDrivers.length > 0 ? (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {filteredDrivers.map((driver) => (
