@@ -19,7 +19,7 @@ const seed = async () => {
     username: 'ad1',
     password: hashedPassword,
     role: 'admin',
-    name: 'TrackMate Admin',
+    name: 'Acropolis Admin',
     email: 'sai254026@gmail.com',
     firstLogin: true
   });

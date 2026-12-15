@@ -1,12 +1,12 @@
 @echo off
 setlocal EnableExtensions EnableDelayedExpansion
 
-title TrackMate Dev Launcher
+title Acropolis Bus System Dev Launcher
 color 0A
 
 echo.
 echo  =========================================
-echo    TrackMate - Starting Development Servers
+echo    Acropolis Bus System - Starting Development Servers
 echo  =========================================
 echo.
 
@@ -23,10 +23,10 @@ echo  Detected frontend port: %VITE_PORT%
 echo.
 
 echo  [1/3] Starting Backend Server (port %BACKEND_PORT%)...
-start "TrackMate Backend" cmd /k "cd /d ""%ROOT%backend"" & npm run dev"
+start "Acropolis Backend" cmd /k "cd /d ""%ROOT%backend"" & npm run dev"
 
 echo  [2/3] Starting Frontend Server (port %VITE_PORT%)...
-start "TrackMate Frontend" cmd /k "cd /d ""%ROOT%frontend"" & npm run dev"
+start "Acropolis Frontend" cmd /k "cd /d ""%ROOT%frontend"" & npm run dev"
 
 echo  [3/3] Waiting 5 seconds for servers to start...
 timeout /t 5 /nobreak >nul

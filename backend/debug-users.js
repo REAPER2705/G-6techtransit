@@ -21,8 +21,8 @@ const debug = async () => {
         username: 'ad1',
         password: hashedPassword,
         role: 'admin',
-        name: 'TrackMate Admin',
-        email: 'admin@trackmate.com',
+        name: 'Acropolis Admin',
+        email: 'admin@acropolis.edu',
         firstLogin: true
       });
       

@@ -22,7 +22,7 @@ const createTestUser = async () => {
       password: hashedPassword,
       role: 'admin',
       name: 'Test Admin',
-      email: 'test@trackmate.local',
+      email: 'test@acropolis.local',
       firstLogin: false
     });
     
