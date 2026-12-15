@@ -2,6 +2,7 @@ import { useMemo, useEffect, useState } from 'react';
 import { MapContainer, Marker, Popup, TileLayer, useMap } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import { INDORE_BENGALI_SQUARE_CENTER, TILE_LAYER_ATTRIBUTION, TILE_LAYER_URL } from '../constants/geo';
 
 const busIcon = new L.Icon({
     iconUrl: '/markers/bus.png',
@@ -38,7 +39,7 @@ const FitBounds = ({ buses }) => {
 };
 
 const AdminMap = ({ buses = [], sosTrips = [], onBusClick }) => {
-    const defaultCenter = { lat: 17.385, lng: 78.4867 };
+    const defaultCenter = INDORE_BENGALI_SQUARE_CENTER;
 
     const activeBuses = useMemo(() =>
         buses.filter(b => b.lastPosition?.lat && b.lastPosition?.lng),
@@ -53,12 +54,12 @@ const AdminMap = ({ buses = [], sosTrips = [], onBusClick }) => {
     return (
         <MapContainer
             center={activeBuses[0]?.lastPosition || defaultCenter}
-            zoom={12}
+            zoom={14}
             style={{ height: '100%', width: '100%', minHeight: '300px' }}
         >
             <TileLayer
-                url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-                attribution='&copy; OpenStreetMap'
+                url={TILE_LAYER_URL}
+                attribution={TILE_LAYER_ATTRIBUTION}
             />
 
             <FitBounds buses={activeBuses.map(b => b.lastPosition)} />

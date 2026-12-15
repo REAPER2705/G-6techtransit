@@ -1,6 +1,7 @@
 import { MapContainer, Marker, Popup, TileLayer } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import { INDORE_BENGALI_SQUARE_CENTER, TILE_LAYER_ATTRIBUTION, TILE_LAYER_URL } from '../constants/geo';
 
 const busIcon = new L.Icon({
   iconUrl: '/markers/bus.png',
@@ -10,11 +11,11 @@ const busIcon = new L.Icon({
 });
 
 const MapView = ({ busPosition, stopPosition }) => {
-  const center = busPosition || stopPosition || { lat: 17.385, lng: 78.4867 };
+  const center = busPosition || stopPosition || INDORE_BENGALI_SQUARE_CENTER;
 
   return (
     <MapContainer center={center} zoom={14} style={{ height: '320px', width: '100%' }}>
-      <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+      <TileLayer url={TILE_LAYER_URL} attribution={TILE_LAYER_ATTRIBUTION} />
       {busPosition && (
         <Marker position={busPosition} icon={busIcon}>
           <Popup>Bus live location</Popup>

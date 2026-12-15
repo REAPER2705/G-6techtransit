@@ -1,6 +1,6 @@
-﻿import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { ArrowUp, ArrowDown, Trash2, GripVertical, MapPin, X } from 'lucide-react';
+import { ArrowUp, ArrowDown, Trash2, GripVertical, MapPin, X, Search, Loader2 } from 'lucide-react';
 import {
   DndContext,
   closestCenter,
@@ -23,9 +23,20 @@ import 'leaflet.pm';
 import 'leaflet.pm/dist/leaflet.pm.css';
 import '../styles/MapEditor.css';
 import { lineToGeoJSON, markerToStop, reorderStopsAlongLine, reindexStops } from '../utils/mapUtils';
-import { ELURU_CENTER, TILE_LAYER_ATTRIBUTION, TILE_LAYER_URL } from '../constants/geo';
+import { INDORE_BENGALI_SQUARE_CENTER, TILE_LAYER_ATTRIBUTION, TILE_LAYER_URL } from '../constants/geo';
 
-const DEFAULT_CENTER = [ELURU_CENTER.lat, ELURU_CENTER.lng];
+const DEFAULT_CENTER = [INDORE_BENGALI_SQUARE_CENTER.lat, INDORE_BENGALI_SQUARE_CENTER.lng];
+
+const haversineKm = (lat1, lng1, lat2, lng2) => {
+  const toRad = (deg) => (deg * Math.PI) / 180;
+  const R = 6371;
+  const dLat = toRad(lat2 - lat1);
+  const dLng = toRad(lng2 - lng1);
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
+  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+};
 
 const stopIcon = new L.Icon({
   iconUrl: '/markers/stop.png',
@@ -181,10 +192,17 @@ const MapEditor = ({ initialRoute = null, initialStops = [], onSave, panelContai
   const mapInstance = useRef(null);
   const polylineLayer = useRef(null);
   const stopMarkers = useRef(new Map());
+  const searchBoxRef = useRef(null);
+  const searchHighlightMarker = useRef(null);
   const [routeGeom, setRouteGeom] = useState(initialRoute);
   const [stops, setStops] = useState(reindexStops(initialStops));
   const [nameEdits, setNameEdits] = useState({});
   const [error, setError] = useState('');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [searchResults, setSearchResults] = useState([]);
+  const [searching, setSearching] = useState(false);
+  const [searchError, setSearchError] = useState('');
+  const [showSearchResults, setShowSearchResults] = useState(false);
   
   // Modal state for stop naming
   const [stopModal, setStopModal] = useState({ 
@@ -371,7 +389,14 @@ const MapEditor = ({ initialRoute = null, initialStops = [], onSave, panelContai
 
     initExistingData();
 
+    if (searchBoxRef.current) {
+      L.DomEvent.disableClickPropagation(searchBoxRef.current);
+      L.DomEvent.disableScrollPropagation(searchBoxRef.current);
+    }
+
     return () => {
+      searchHighlightMarker.current?.remove();
+      searchHighlightMarker.current = null;
       mapInstance.current?.remove();
       mapInstance.current = null;
       stopMarkers.current.clear();
@@ -554,9 +579,172 @@ const MapEditor = ({ initialRoute = null, initialStops = [], onSave, panelContai
     </div>
   );
 
+  const handlePlaceSearch = async (e) => {
+    e?.preventDefault();
+    const raw = searchQuery.trim();
+    if (!raw) {
+      setSearchResults([]);
+      setShowSearchResults(false);
+      setSearchError('');
+      return;
+    }
+
+    setSearching(true);
+    setSearchError('');
+    setShowSearchResults(true);
+
+    try {
+      const fetchPlaces = async (q) => {
+        const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&limit=8&countrycodes=in&viewbox=75.70,22.86,76.08,22.55&q=${encodeURIComponent(q)}`;
+        const res = await fetch(url, {
+          headers: { Accept: 'application/json' }
+        });
+        if (!res.ok) throw new Error('Search request failed');
+        return res.json();
+      };
+
+      let results = await fetchPlaces(raw);
+      if ((!results || results.length === 0) && !raw.toLowerCase().includes('indore')) {
+        results = await fetchPlaces(`${raw}, Indore`);
+      }
+
+      const refCenter = mapInstance.current
+        ? mapInstance.current.getCenter()
+        : INDORE_BENGALI_SQUARE_CENTER;
+
+      const sorted = (results || [])
+        .map((item) => {
+          const lat = parseFloat(item.lat);
+          const lng = parseFloat(item.lon);
+          return {
+            ...item,
+            lat,
+            lng,
+            distanceKm: haversineKm(refCenter.lat, refCenter.lng, lat, lng)
+          };
+        })
+        .sort((a, b) => a.distanceKm - b.distanceKm)
+        .slice(0, 6);
+
+      setSearchResults(sorted);
+      if (sorted.length === 0) {
+        setSearchError('No matching places found nearby.');
+      }
+    } catch {
+      setSearchError('Unable to search places right now.');
+      setSearchResults([]);
+    } finally {
+      setSearching(false);
+    }
+  };
+
+  const handleSelectPlace = (place) => {
+    const map = mapInstance.current;
+    if (!map) return;
+
+    map.flyTo([place.lat, place.lng], 16, { duration: 0.8 });
+
+    if (searchHighlightMarker.current) {
+      searchHighlightMarker.current.remove();
+    }
+
+    const shortLabel = place.display_name?.split(',').slice(0, 2).join(',') || 'Selected Place';
+    searchHighlightMarker.current = L.circleMarker([place.lat, place.lng], {
+      radius: 9,
+      color: '#f97316',
+      weight: 3,
+      fillColor: '#fff7ed',
+      fillOpacity: 0.9
+    })
+      .addTo(map)
+      .bindPopup(`<strong>${shortLabel}</strong><br/><span style="font-size:11px;color:#64748b;">Use the marker tool to add a stop here</span>`)
+      .openPopup();
+
+    setSearchQuery(shortLabel);
+    setShowSearchResults(false);
+  };
+
+  const handleClearSearch = () => {
+    setSearchQuery('');
+    setSearchResults([]);
+    setSearchError('');
+    setShowSearchResults(false);
+    if (searchHighlightMarker.current) {
+      searchHighlightMarker.current.remove();
+      searchHighlightMarker.current = null;
+    }
+  };
+
   return (
     <div className="map-editor relative h-full w-full rounded-2xl overflow-hidden">
       <div className="map-editor__canvas h-full w-full" ref={mapNode} aria-label="Route map editor" />
+
+      {/* Nearest Known Place Search Overlay */}
+      <div
+        ref={searchBoxRef}
+        className="absolute top-3 right-3 z-[1000] w-72 sm:w-80 max-w-[calc(100%-4.5rem)]"
+      >
+        <form
+          onSubmit={handlePlaceSearch}
+          className="flex items-center gap-1.5 rounded-xl bg-slate-900/95 backdrop-blur-md border border-white/15 px-3 py-2 shadow-xl"
+        >
+          <Search className="w-4 h-4 text-orange-400 shrink-0" />
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            onFocus={() => {
+              if (searchResults.length > 0) setShowSearchResults(true);
+            }}
+            placeholder="Search place (e.g. Bicholi, Bengali Square)"
+            className="w-full bg-transparent text-xs sm:text-sm text-white placeholder:text-slate-400 focus:outline-none"
+          />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={handleClearSearch}
+              className="p-1 rounded-md text-slate-400 hover:text-white hover:bg-white/10"
+              aria-label="Clear place search"
+            >
+              <X className="w-3.5 h-3.5" />
+            </button>
+          )}
+          <button
+            type="submit"
+            disabled={searching}
+            className="px-2.5 py-1 rounded-lg bg-orange-500 hover:bg-orange-600 text-white text-xs font-semibold transition disabled:opacity-60 shrink-0"
+          >
+            {searching ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : 'Go'}
+          </button>
+        </form>
+
+        {showSearchResults && (searchResults.length > 0 || searchError) && (
+          <div className="mt-1.5 rounded-xl bg-slate-900/95 backdrop-blur-md border border-white/15 shadow-2xl overflow-hidden max-h-60 overflow-y-auto">
+            {searchError && searchResults.length === 0 ? (
+              <div className="px-3 py-2.5 text-xs text-slate-400">{searchError}</div>
+            ) : (
+              searchResults.map((place) => (
+                <button
+                  key={place.place_id}
+                  type="button"
+                  onClick={() => handleSelectPlace(place)}
+                  className="w-full text-left px-3 py-2.5 hover:bg-white/10 transition border-b border-white/5 last:border-b-0 flex items-start gap-2"
+                >
+                  <MapPin className="w-3.5 h-3.5 text-orange-400 shrink-0 mt-0.5" />
+                  <div className="min-w-0 flex-1">
+                    <p className="text-xs font-medium text-white truncate">
+                      {place.display_name?.split(',').slice(0, 2).join(',')}
+                    </p>
+                    <p className="text-[11px] text-slate-400 truncate">
+                      {place.display_name} ({place.distanceKm.toFixed(1)} km)
+                    </p>
+                  </div>
+                </button>
+              ))
+            )}
+          </div>
+        )}
+      </div>
       {/* If a panel ref is provided, portal the content there. Otherwise fallback to overlay (or hide) */}
       {panelContainerRef && panelContainerRef.current
         ? createPortal(panelContent, panelContainerRef.current)

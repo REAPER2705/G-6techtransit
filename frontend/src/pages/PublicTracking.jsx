@@ -239,7 +239,7 @@ const PublicTracking = () => {
 
             {/* Map */}
             <div style={styles.mapWrapper}>
-                <MapContainer center={[ELURU_CENTER.lat, ELURU_CENTER.lng]} zoom={13} minZoom={5} style={{ height: 'calc(100vh - 110px)', width: '100%' }} scrollWheelZoom>
+                <MapContainer center={[ELURU_CENTER.lat, ELURU_CENTER.lng]} zoom={14} minZoom={5} style={{ height: 'calc(100vh - 110px)', width: '100%' }} scrollWheelZoom>
                     <TileLayer url={TILE_LAYER_URL} attribution={TILE_LAYER_ATTRIBUTION} />
                     <AnimatedBusMarker position={busPosition} />
                     {stopMarkers.map((s, i) => (
