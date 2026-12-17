@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import toast from 'react-hot-toast';
 import { api } from '../utils/api';
 import Drawer from '../components/Drawer';
@@ -52,14 +52,29 @@ const StopCard = ({ stop, onEdit, onDelete }) => (
         <div className="flex flex-wrap gap-x-4 gap-y-1 mt-1 text-xs text-slate-400">
           <span className="flex items-center gap-1">
             <MapPin className="w-3 h-3" />
-            {Number.isFinite(Number(stop.latitude)) ? Number(stop.latitude).toFixed(4) : '—'}, 
-            {Number.isFinite(Number(stop.longitude)) ? Number(stop.longitude).toFixed(4) : '—'}
+            {stop.latitude != null && Number.isFinite(Number(stop.latitude)) ? Number(stop.latitude).toFixed(4) : '—'},{' '}
+            {stop.longitude != null && Number.isFinite(Number(stop.longitude)) ? Number(stop.longitude).toFixed(4) : '—'}
           </span>
           <span className="flex items-center gap-1">
             <Clock className="w-3 h-3" />
             {stop.averageTravelMinutes} min
           </span>
+          {(stop.firstShiftArrival || stop.secondShiftArrival) && (
+            <span className="flex items-center gap-1 text-orange-300">
+              1st: {stop.firstShiftArrival || '—'} · 2nd: {stop.secondShiftArrival || '—'}
+            </span>
+          )}
+          {stop.coordinateStatus === 'synthetic_demo_not_for_navigation' && (
+            <span className="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[10px]">
+              Demo Coords
+            </span>
+          )}
         </div>
+        {stop.verificationNotes && (
+          <p className="text-[11px] text-amber-300/80 mt-1 truncate" title={stop.verificationNotes}>
+            Note: {stop.verificationNotes}
+          </p>
+        )}
       </div>
       <div className="flex items-center gap-1">
         <button

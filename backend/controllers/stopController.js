@@ -2,11 +2,19 @@ const Stop = require('../models/Stop');
 const Route = require('../models/Route');
 const StudentAssignment = require('../models/StudentAssignment');
 
+const toOptionalCoord = (val) => {
+  if (val === null || val === undefined || val === '') return null;
+  const num = Number(val);
+  return Number.isFinite(num) ? num : null;
+};
+
 const normalizeRouteStop = (stop, index) => ({
   name: stop.name?.trim() || `Stop ${index + 1}`,
-  latitude: Number(stop.lat ?? stop.latitude),
-  longitude: Number(stop.lng ?? stop.longitude),
+  latitude: toOptionalCoord(stop.lat ?? stop.latitude),
+  longitude: toOptionalCoord(stop.lng ?? stop.longitude),
   sequence: Number.isFinite(stop.seq ?? stop.sequence) ? stop.seq ?? stop.sequence : index,
+  firstShiftArrival: stop.firstShiftArrival?.trim() || '',
+  secondShiftArrival: stop.secondShiftArrival?.trim() || '',
   averageTravelMinutes: Number.isFinite(stop.averageTravelMinutes) ? stop.averageTravelMinutes : 2
 });
 
@@ -15,9 +23,11 @@ const refreshRouteStops = async (routeId) => {
   await Route.findByIdAndUpdate(routeId, {
     stops: stops.map((stop, index) => ({
       name: stop.name,
-      lat: stop.latitude,
-      lng: stop.longitude,
-      seq: Number.isFinite(stop.sequence) ? stop.sequence : index
+      lat: stop.latitude ?? null,
+      lng: stop.longitude ?? null,
+      seq: Number.isFinite(stop.sequence) ? stop.sequence : index,
+      firstShiftArrival: stop.firstShiftArrival || '',
+      secondShiftArrival: stop.secondShiftArrival || ''
     }))
   });
 };
@@ -33,12 +43,10 @@ const ensureStopsExistForRoute = async (routeId) => {
     return [];
   }
 
-  const docs = route.stops
-    .map((stop, index) => ({
-      route: routeId,
-      ...normalizeRouteStop(stop, index)
-    }))
-    .filter((stop) => Number.isFinite(stop.latitude) && Number.isFinite(stop.longitude));
+  const docs = route.stops.map((stop, index) => ({
+    route: routeId,
+    ...normalizeRouteStop(stop, index)
+  }));
 
   if (!docs.length) {
     return [];

@@ -159,6 +159,8 @@ const ManageStudents = () => {
   const [selectedIds, setSelectedIds] = useState(new Set());
   const [selectionMode, setSelectionMode] = useState(false);
   const [bulkConfirm, setBulkConfirm] = useState(false);
+  const [clearAllOpen, setClearAllOpen] = useState(false);
+  const [clearingAll, setClearingAll] = useState(false);
 
   const loadStudents = async () => {
     setLoading(true);
@@ -276,11 +278,11 @@ const ManageStudents = () => {
     const ids = [...selectedIds];
     setBulkConfirm(false);
     let deleted = 0;
-    for (const id of ids) {
-      try {
-        await api.delete(`/admin/students/${id}`);
-        deleted++;
-      } catch { /* skip failures */ }
+    const chunkSize = 25;
+    for (let i = 0; i < ids.length; i += chunkSize) {
+      const chunk = ids.slice(i, i + chunkSize);
+      const results = await Promise.allSettled(chunk.map((id) => api.delete(`/admin/students/${id}`)));
+      deleted += results.filter((r) => r.status === 'fulfilled').length;
     }
     toast.success(`${deleted} student${deleted !== 1 ? 's' : ''} deleted`);
     exitSelection();
@@ -448,7 +450,16 @@ const ManageStudents = () => {
             <h1 className="text-2xl font-bold text-white">Student Directory</h1>
             <p className="text-sm text-slate-400 mt-1">Manage student accounts and view assignments</p>
           </div>
-          <div className="flex gap-2 sm:w-auto w-full">
+          <div className="flex flex-wrap gap-2 sm:w-auto w-full">
+            {students.length > 0 && !selectionMode && (
+              <button
+                onClick={() => setClearAllOpen(true)}
+                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-red-500/30 bg-red-500/15 text-red-300 hover:bg-red-500/25 font-medium transition sm:w-auto"
+              >
+                <Trash2 className="w-4 h-4" />
+                Clear All
+              </button>
+            )}
             <button
               onClick={openCsvModal}
               className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-white/10 text-slate-300 font-medium hover:bg-white/5 hover:border-white/20 transition sm:w-auto flex-1"
@@ -968,6 +979,26 @@ const ManageStudents = () => {
         confirmLabel="Delete All"
         onConfirm={handleBulkDelete}
         onCancel={() => setBulkConfirm(false)}
+      />
+      <ConfirmDialog
+        open={clearAllOpen}
+        title="Clear All Students?"
+        message="This will permanently delete all student accounts and student bus/stop assignments. Buses, drivers, routes, and stops will be kept."
+        confirmLabel={clearingAll ? 'Clearing...' : 'Clear All'}
+        onConfirm={async () => {
+          setClearingAll(true);
+          try {
+            const res = await api.delete('/admin/students/clear-all');
+            toast.success(`Cleared ${res.data?.deleted?.students ?? 0} students and ${res.data?.deleted?.assignments ?? 0} assignments`);
+            setClearAllOpen(false);
+            loadStudents();
+          } catch (error) {
+            toast.error(error.response?.data?.message || 'Failed to clear students');
+          } finally {
+            setClearingAll(false);
+          }
+        }}
+        onCancel={() => !clearingAll && setClearAllOpen(false)}
       />
     </main>
   );

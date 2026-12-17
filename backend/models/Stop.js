@@ -9,15 +9,45 @@ const stopSchema = new mongoose.Schema(
     },
     latitude: {
       type: Number,
-      required: true
+      default: null
     },
     longitude: {
       type: Number,
-      required: true
+      default: null
+    },
+    coordinateStatus: {
+      type: String,
+      trim: true,
+      default: ''
     },
     sequence: {
       type: Number,
       required: true
+    },
+    firstShiftArrival: {
+      type: String,
+      trim: true,
+      default: ''
+    },
+    firstShiftStatus: {
+      type: String,
+      trim: true,
+      default: ''
+    },
+    secondShiftArrival: {
+      type: String,
+      trim: true,
+      default: ''
+    },
+    secondShiftStatus: {
+      type: String,
+      trim: true,
+      default: ''
+    },
+    verificationNotes: {
+      type: String,
+      trim: true,
+      default: ''
     },
     route: {
       type: mongoose.Schema.Types.ObjectId,

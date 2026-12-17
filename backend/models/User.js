@@ -25,6 +25,11 @@ const userSchema = new mongoose.Schema(
       type: String,
       trim: true
     },
+    phoneStatus: {
+      type: String,
+      trim: true,
+      default: ''
+    },
     email: {
       type: String,
       trim: true,

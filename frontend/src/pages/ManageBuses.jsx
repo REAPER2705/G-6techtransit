@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import toast from 'react-hot-toast';
 import { api } from '../utils/api';
 import Drawer from '../components/Drawer';
@@ -72,7 +72,14 @@ const BusCard = ({ bus, onEdit, onDelete, selectionMode, isSelected, onToggleSel
           </div>
           <div className="min-w-0">
             <h3 className="text-white font-semibold truncate">{bus.name}</h3>
-            <p className="text-xs text-slate-400 font-mono">{bus.numberPlate}</p>
+            <p className="text-xs text-slate-400 font-mono">
+              {bus.numberPlate}
+              {bus.numberPlateStatus === 'synthetic_temporary_pending_admin' && (
+                <span className="ml-1.5 px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[10px] font-sans">
+                  Verify Plate
+                </span>
+              )}
+            </p>
           </div>
         </div>
         <span className={`px-2 py-1 rounded-full text-xs font-medium flex-shrink-0 ${hasRoute
@@ -137,6 +144,8 @@ const ManageBuses = () => {
   const [selectedIds, setSelectedIds] = useState(new Set());
   const [selectionMode, setSelectionMode] = useState(false);
   const [bulkConfirm, setBulkConfirm] = useState(false);
+  const [clearAllOpen, setClearAllOpen] = useState(false);
+  const [clearingAll, setClearingAll] = useState(false);
 
   const loadBuses = async () => {
     try {
@@ -244,11 +253,11 @@ const ManageBuses = () => {
     const ids = [...selectedIds];
     setBulkConfirm(false);
     let deleted = 0;
-    for (const id of ids) {
-      try {
-        await api.delete(`/buses/${id}`);
-        deleted++;
-      } catch { /* skip failures */ }
+    const chunkSize = 20;
+    for (let i = 0; i < ids.length; i += chunkSize) {
+      const chunk = ids.slice(i, i + chunkSize);
+      const results = await Promise.allSettled(chunk.map((id) => api.delete(`/buses/${id}`)));
+      deleted += results.filter((r) => r.status === 'fulfilled').length;
     }
     toast.success(`${deleted} bus${deleted !== 1 ? 'es' : ''} deleted`);
     exitSelection();
@@ -287,6 +296,15 @@ const ManageBuses = () => {
             <p className="text-sm text-slate-400 mt-1">Manage buses, routes, and drivers</p>
           </div>
           <div className="flex gap-2 sm:w-auto w-full">
+            {buses.length > 0 && !selectionMode && (
+              <button
+                onClick={() => setClearAllOpen(true)}
+                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-red-500/30 bg-red-500/15 text-red-300 hover:bg-red-500/25 font-medium transition sm:w-auto"
+              >
+                <Trash2 className="w-4 h-4" />
+                Clear All
+              </button>
+            )}
             <button
               onClick={() => { if (selectionMode) exitSelection(); else setSelectionMode(true); }}
               className={`flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border font-medium transition sm:w-auto ${selectionMode
@@ -566,6 +584,26 @@ const ManageBuses = () => {
         confirmLabel="Delete All"
         onConfirm={handleBulkDelete}
         onCancel={() => setBulkConfirm(false)}
+      />
+      <ConfirmDialog
+        open={clearAllOpen}
+        title="Clear All Transport Data?"
+        message="This will permanently delete all buses, drivers, routes, stops, and student assignments. Admin accounts are preserved."
+        confirmLabel={clearingAll ? 'Clearing...' : 'Clear All'}
+        onConfirm={async () => {
+          setClearingAll(true);
+          try {
+            await api.delete('/admin/transport/clear-all?includeStudents=true');
+            toast.success('All transport records cleared');
+            setClearAllOpen(false);
+            loadBuses();
+          } catch (error) {
+            toast.error(error.response?.data?.message || 'Failed to clear transport data');
+          } finally {
+            setClearingAll(false);
+          }
+        }}
+        onCancel={() => !clearingAll && setClearAllOpen(false)}
       />
     </main>
   );

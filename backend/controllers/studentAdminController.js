@@ -284,4 +284,23 @@ const bulkUploadStudents = async (req, res) => {
   }
 };
 
-module.exports = { listStudents, createStudent, updateStudent, deleteStudent, bulkUploadStudents };
+const clearAllStudents = async (_req, res) => {
+  try {
+    const [assignmentsRes, studentsRes] = await Promise.all([
+      StudentAssignment.deleteMany({}),
+      User.deleteMany({ role: 'student' })
+    ]);
+    res.json({
+      message: 'All student accounts and assignments cleared.',
+      deleted: {
+        students: studentsRes.deletedCount || 0,
+        assignments: assignmentsRes.deletedCount || 0
+      }
+    });
+  } catch (error) {
+    console.error('clearAllStudents error:', error);
+    res.status(500).json({ message: 'Failed to clear students', error: error.message });
+  }
+};
+
+module.exports = { listStudents, createStudent, updateStudent, deleteStudent, bulkUploadStudents, clearAllStudents };

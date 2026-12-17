@@ -4,23 +4,32 @@ const Stop = require('../models/Stop');
 const StudentAssignment = require('../models/StudentAssignment');
 const { DEFAULT_SEG_SEC } = require('../config/constants');
 
+const toOptionalCoord = (val) => {
+  if (val === null || val === undefined || val === '') return null;
+  const num = Number(val);
+  return Number.isFinite(num) ? num : null;
+};
+
 const normalizeStopsPayload = (stops = []) =>
   stops
     .map((stop, index) => ({
       name: stop.name?.trim() || `Stop ${index + 1}`,
-      lat: Number(stop.lat ?? stop.latitude),
-      lng: Number(stop.lng ?? stop.longitude),
-      seq: stop.seq ?? stop.sequence ?? index
+      lat: toOptionalCoord(stop.lat ?? stop.latitude),
+      lng: toOptionalCoord(stop.lng ?? stop.longitude),
+      seq: stop.seq ?? stop.sequence ?? index,
+      firstShiftArrival: stop.firstShiftArrival?.trim() || '',
+      secondShiftArrival: stop.secondShiftArrival?.trim() || ''
     }))
-    .filter((stop) => Number.isFinite(stop.lat) && Number.isFinite(stop.lng))
     .sort((a, b) => a.seq - b.seq);
 
 const buildStopDocument = (routeId, stop, index) => ({
   route: routeId,
   name: stop.name,
-  latitude: stop.lat,
-  longitude: stop.lng,
+  latitude: toOptionalCoord(stop.lat ?? stop.latitude),
+  longitude: toOptionalCoord(stop.lng ?? stop.longitude),
   sequence: Number.isFinite(stop.seq) ? stop.seq : index,
+  firstShiftArrival: stop.firstShiftArrival || '',
+  secondShiftArrival: stop.secondShiftArrival || '',
   averageTravelMinutes: Number.isFinite(stop.averageTravelMinutes) ? stop.averageTravelMinutes : 2
 });
 

@@ -292,6 +292,9 @@ const MapEditor = ({ initialRoute = null, initialStops = [], onSave, panelContai
   };
 
   const addMarkerLayer = (stop) => {
+    if (stop.lat == null || stop.lng == null || !Number.isFinite(Number(stop.lat)) || !Number.isFinite(Number(stop.lng))) {
+      return;
+    }
     const marker = L.marker([stop.lat, stop.lng], { draggable: true, icon: stopIcon });
     marker.bindPopup(`<strong>${stop.name}</strong>`);
     marker.addTo(mapInstance.current);

@@ -26,6 +26,8 @@ const ManageRoutes = () => {
   const [initialStops, setInitialStops] = useState([]);
   const [selectedRoute, setSelectedRoute] = useState(null);
   const [confirmState, setConfirmState] = useState({ open: false, target: null });
+  const [clearAllOpen, setClearAllOpen] = useState(false);
+  const [clearingAll, setClearingAll] = useState(false);
   const panelRef = useRef(null);
 
   // Pending review data from Step 2
@@ -121,6 +123,21 @@ const ManageRoutes = () => {
       loadRoutes();
     } catch (error) {
       toast.error(error.response?.data?.message || 'Unable to delete route');
+    }
+  };
+
+  const handleClearAll = async () => {
+    setClearingAll(true);
+    try {
+      await api.delete('/admin/transport/clear-all?includeStudents=true');
+      toast.success('All routes, buses, drivers, stops, and student assignments cleared');
+      setClearAllOpen(false);
+      resetEditor();
+      loadRoutes();
+    } catch (error) {
+      toast.error(error.response?.data?.message || 'Unable to clear transport data');
+    } finally {
+      setClearingAll(false);
     }
   };
 
@@ -250,7 +267,20 @@ const ManageRoutes = () => {
                   <Layers className="w-4 h-4" />
                   Saved Routes
                 </h3>
-                <span className="rw-routes-count">{routes.length}</span>
+                <div className="flex items-center gap-2">
+                  {routes.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => setClearAllOpen(true)}
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-red-500/15 hover:bg-red-500/25 text-red-400 text-xs font-medium transition"
+                      title="Clear all routes and transport data"
+                    >
+                      <Trash2 className="w-3.5 h-3.5" />
+                      Clear All
+                    </button>
+                  )}
+                  <span className="rw-routes-count">{routes.length}</span>
+                </div>
               </div>
 
               <div className="rw-routes-list">
@@ -432,7 +462,9 @@ const ManageRoutes = () => {
                     <div className="rw-stop-tl-info">
                       <span className="rw-stop-tl-name">{stop.name}</span>
                       <span className="rw-stop-tl-coords">
-                        {stop.lat.toFixed(4)}, {stop.lng.toFixed(4)}
+                        {stop.lat != null && stop.lng != null
+                          ? `${Number(stop.lat).toFixed(4)}, ${Number(stop.lng).toFixed(4)}`
+                          : 'No coordinates'}
                       </span>
                     </div>
                   </div>
@@ -476,6 +508,14 @@ const ManageRoutes = () => {
         confirmLabel="Delete"
         onConfirm={confirmDelete}
         onCancel={() => setConfirmState({ open: false, target: null })}
+      />
+      <ConfirmDialog
+        open={clearAllOpen}
+        title="Clear All Transport Data?"
+        message="This will permanently delete all routes, stops, buses, drivers, and student assignments. Admin accounts are preserved."
+        confirmLabel={clearingAll ? 'Clearing...' : 'Clear All'}
+        onConfirm={handleClearAll}
+        onCancel={() => !clearingAll && setClearAllOpen(false)}
       />
     </div>
   );

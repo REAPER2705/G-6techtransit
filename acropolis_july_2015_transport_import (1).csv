@@ -1,0 +1,521 @@
+﻿bus_code,bus_registration_number,driver_name,driver_phone,driver_email,driver_role,bus_capacity,bus_model,bus_status,route_name,direction,route_is_active,stop_name,stop_order,first_shift_arrival,second_shift_arrival,latitude,longitude,total_distance_km,estimated_duration_minutes,source_note
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Pragati Nagar Ring Road (Start),1,7:00,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Footi Kothi Chouraha,2,7:05,9:08,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Shankar Kirana Gumasta Nagar,3,7:07,9:13,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Gumasta Nagar Chouraha,4,7:08,9:14,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Charumedicoz (Kothari Clinic),5,7:10,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Dravid Nagar,6,7:11,9:16,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Mhow Naka Shiv Mandir,7,7:12,9:18,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Bhawarkua Chouraha,8,7:21,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-47,MP-09 FA-5572,Shri Santosh Choudhary,,,driver,,,active,July 2015 Arrival Route - G-47,to_college,True,Acropolis College,9,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,CAT Chouraha (Start),1,6:55,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Hawa Bungla (CAT Road),2,6:58,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Gopur Chowki (Ring Road),3,7:02,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Jarolia Market,4,7:03,9:06,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Sai Dwar,5,6:59,9:07,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Relax Garden,6,7:00,9:08,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Sudama Nagar Ring Road,7,7:04,9:07,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Footi Kothi Chouraha,8,7:03,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Suruchi Garden,9,7:05,9:08,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Reliance Fresh Footi Kothi Chouraha,10,7:04,9:11,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Shankar Kirana Gumasta Nagar,11,7:07,9:07,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Gumasta Nagar Shiv Mandir,12,7:08,9:08,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Gumasta Nagar Chouraha,13,7:09,9:09,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Charumedicoz (Kothari Clinic),14,7:10,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Ranjit Hanuman,15,7:06,9:12,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Dravid Nagar,16,7:12,9:12,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Usha Nagar,17,7:07,9:13,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Mhow Naka Shiv Mandir,18,7:13,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Mhow Naka Chouraha,19,7:08,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Old GDC Jairampur Colony Chouraha,20,7:09,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Collector Chauraha,21,7:15,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Juni Indore Bridge,22,7:17,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Sindhi Colony,23,7:12,9:22,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Ashok Nagar Bhauwarkua Main Road,24,7:20,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Bhawarkua Chouraha,25,7:22,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-39,MP-09 FA-4890,Shri Ravi Rathore,,,driver,,,active,July 2015 Arrival Route - G-39,to_college,True,Acropolis College,26,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-34,MP-09 FA-4387,Shri Mohammad Firoz,,,driver,,,active,July 2015 Arrival Route - G-34,to_college,True,Chandan Nagar Thana (Start),1,7:05,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-34,MP-09 FA-4387,Shri Mohammad Firoz,,,driver,,,active,July 2015 Arrival Route - G-34,to_college,True,Bhawarkua Chouraha,2,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-34,MP-09 FA-4387,Shri Mohammad Firoz,,,driver,,,active,July 2015 Arrival Route - G-34,to_college,True,Nemawar Road,3,7:16,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-34,MP-09 FA-4387,Shri Mohammad Firoz,,,driver,,,active,July 2015 Arrival Route - G-34,to_college,True,Teen Imali,4,7:17,9:31,,,,,July 2015 timetable; blank means no legible time supplied
+G-34,MP-09 FA-4387,Shri Mohammad Firoz,,,driver,,,active,July 2015 Arrival Route - G-34,to_college,True,Musakhedi,5,7:20,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-34,MP-09 FA-4387,Shri Mohammad Firoz,,,driver,,,active,July 2015 Arrival Route - G-34,to_college,True,Acropolis College,6,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Kila Maidan (Start),1,7:00,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Marimata Chouraha,2,7:00,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Agniban Press Chouraha,3,7:08,9:18,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Rajkumar Bridge (Vallabh Nagar),4,7:10,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,City Office Chouraha,5,7:16,9:26,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Janjirwala Chouraha,6,7:17,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Mahidpurwala Chouraha,7,7:18,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Palasia Thana,8,7:20,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Khajrana Chouraha,9,7:25,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Malvi Petrol Pump,10,7:30,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-41,MP-09 FA-4892,Shri Onkarlal Choudhary,,,driver,,,active,July 2015 Arrival Route - G-41,to_college,True,Acropolis College,11,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Banganga Stop Old Naka (Start),1,6:50,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Sangam Nagar,2,7:05,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Khada Ganpati,3,7:05,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Mahesh Gard Line Petrol Pump,4,7:06,9:07,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Marimata Chouraha,5,7:10,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Agniban Press Chouraha,6,7:13,9:18,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Rajkumar Bridge (Vallabh Nagar),7,7:15,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Malwa Mill,8,7:20,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Ranisati Gate,9,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,City Office Chouraha,10,7:22,9:26,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Janjirwala Chouraha,11,7:23,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Mahidpurwala Chouraha,12,7:25,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Palasia Thana,13,7:27,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Khajrana Chouraha,14,7:32,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Malvi Petrol Pump,15,7:37,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-7,MP-09 FA-1691,Shri Gautam Nagar,,,driver,,,active,July 2015 Arrival Route - G-7,to_college,True,Acropolis College,16,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,RTO (Start),1,7:10,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Lokmanya Nagar,2,7:12,9:12,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Vinay Nagar,3,7:13,9:13,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Keshar Bag Railway Bridge,4,7:15,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,IPS College,5,7:10,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Rajiv Gandhi Chouraha,6,7:22,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Vishnupuri Chouraha,7,7:25,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Bhawarkua Chouraha,8,7:26,9:36,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Indrapuri,9,7:27,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Asharam Bapu Chouraha,10,7:28,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,SDPS College,11,7:30,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Teen Imali Square,12,7:30,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Khandwa Naka Chouraha,13,7:32,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Mushakhedi Square,14,7:32,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Pipliya Hana Square,15,7:35,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Limbodi Gate Rani Bagh,16,7:36,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Tejaji Nagar,17,7:40,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-30,MP-09 FA-3944,Shri D. Makwana,,,driver,,,active,July 2015 Arrival Route - G-30,to_college,True,Acropolis College,18,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Kodariya (Mhow) Start,1,6:15,,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Dreamland Square,2,6:25,8:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Hotel Shyam Vilas Palace,3,6:35,8:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Hari Phatak Railway Crossing,4,6:40,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Rau Bypass,5,6:45,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Rau A.B. Road Bus Stand,6,6:50,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Silicon City,7,6:55,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,IPS College,8,7:00,,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Rajendra Nagar Thana Start,9,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Bijalpur Chouraha,10,7:17,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Gadbadi Pooliya,11,7:20,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Choithram Mandi Chouraha,12,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Rajiv Gandhi Chouraha,13,7:22,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Vishnupuri Chouraha,14,7:25,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Bhawarkua Chouraha,15,7:26,9:36,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Indrapuri,16,7:27,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Asharam Bapu Chouraha,17,7:28,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-17,MP-09 FA-1525,Jeevan S. Thakur,,,driver,,,active,July 2015 Arrival Route - G-17,to_college,True,Acropolis College,18,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-16,MP-09 FA-1081,Shri Praveen Yadav,,,driver,,,active,July 2015 Arrival Route - G-16,to_college,True,Tejaji Nagar,1,,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-16,MP-09 FA-1081,Shri Praveen Yadav,,,driver,,,active,July 2015 Arrival Route - G-16,to_college,True,Acropolis College,2,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Raj Complex Annapurna Road (Mhow Naka Start),1,7:05,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Sachidnand Nagar,2,7:06,9:06,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Dashera Maidan,3,7:07,9:07,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Bank Colony Chouraha,4,7:08,9:08,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Anapurna Mandir,5,7:10,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Mishra Nagar,6,7:12,9:12,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Chanankya Puri Chouraha,7,7:15,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Vaishali Nagar Chouraha,8,7:17,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Rajendra Nagar Railway Station,9,7:23,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Rajendra Nagar Dutt Mandir,10,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Reti Mandi Chouraha,11,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Kandhari Julewala A.B. Road,12,7:31,9:31,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Rajendra Nagar Thana Start,13,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Bijalpur Chouraha,14,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Choithram Mandi Chouraha,15,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Rajiv Gandhi Chouraha,16,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Vishnupuri Chouraha,17,7:39,9:39,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Gurudwara A.B. Road,18,7:39,9:39,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Bhawarkua Chouraha,19,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Indrapuri,20,7:41,,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Asharam Bapu Chouraha,21,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-15,MP-09 FA-1063,Shri Kayyum Khan,,,driver,,,active,July 2015 Arrival Route - G-15,to_college,True,Acropolis College,22,8:10,10:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Chanankya Puri Chouraha,1,7:15,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Vaishali Nagar Chouraha,2,7:17,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Rajendra Nagar Railway Station,3,7:23,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Rajendra Nagar Dutt Mandir,4,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Reti Mandi Chouraha,5,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Kandhari Julewala A.B. Road,6,7:31,9:31,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Rajendra Nagar Thana Start,7,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Bijalpur Chouraha,8,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Choithram Mandi Chouraha,9,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Rajiv Gandhi Chouraha,10,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Asharam Bapu Chouraha,11,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-18,MP-09 FA-1524,Shri Jeevan S. Chavda,,,driver,,,active,July 2015 Arrival Route - G-18,to_college,True,Acropolis College,12,8:10,10:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Acropolis College (Initial/Start),1,6:00,8:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Ramchand Nagar Petrol Pump (Start),2,7:03,9:13,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Bada Ganpati,3,7:07,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Rajmohalla Chouraha Petrol Pump (Start),4,7:10,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Malganj Chouraha,5,7:13,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Narsingh Bazar Chouraha,6,7:14,9:24,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Bartanbazar Chouraha,7,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Gurudwara Jawaharmarg,8,7:17,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Saifi Hotel,9,7:23,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Patel Bridge,10,7:25,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Patel Pratima,11,7:27,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Shrimaya Hotel Madhumilan Chouraha,12,7:30,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Dhakkanwala Kua,13,7:32,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Kanadia Bypass,14,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-38,MP-09 FA-5571,Shri Ghanshyam Chouhan,,,driver,,,active,July 2015 Arrival Route - G-38,to_college,True,Acropolis College,15,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Gandhi Nagar (Start),1,6:50,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Aerodrum Thana,2,6:55,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Vidhya Dham,3,6:57,9:07,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Kalani Nagar,4,7:00,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Shikshak Nagar,5,7:02,9:12,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Ramchand Nagar Petrol Pump (Start),6,7:05,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Bada Ganpati,7,7:07,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Rajmohalla Chouraha Petrol Pump (Start),8,7:10,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Malganj Chouraha,9,7:13,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Narsingh Bazar Chouraha,10,7:14,9:24,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Bartanbazar Chouraha,11,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Gurudwara Jawaharmarg,12,7:17,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Saifi Hotel,13,7:23,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Patel Bridge,14,7:25,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Patel Pratima,15,7:27,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Shrimaya Hotel Madhumilan Chouraha,16,7:30,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Dhakkanwala Kua,17,7:31,9:41,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Kanadia Bypass,18,7:45,10:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-21,MP-09 FA-1521,Shri Murarilal ji Mandloi,,,driver,,,active,July 2015 Arrival Route - G-21,to_college,True,Acropolis College,19,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-49,MP-09 FA-4889,Shri Gajju Limanpure,,,driver,,,active,July 2015 Arrival Route - G-49,to_college,True,Dhakkanwala Kua,1,7:31,9:41,,,,,July 2015 timetable; blank means no legible time supplied
+G-49,MP-09 FA-4889,Shri Gajju Limanpure,,,driver,,,active,July 2015 Arrival Route - G-49,to_college,True,Kanadia Bypass,2,7:45,10:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-49,MP-09 FA-4889,Shri Gajju Limanpure,,,driver,,,active,July 2015 Arrival Route - G-49,to_college,True,Acropolis College,3,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Bapat Chouraha (Start),1,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Maruti Nagar Chouraha,2,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,ITI Back Side,3,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Clerk Colony,4,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Gori Nagar,5,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,ITI Front Side,6,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Hera Nagar,7,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,MR-10 Chouraha,8,7:46,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Heera Nagar Thana,9,7:47,9:47,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Front Side of Hotel Landmark Fortune,10,7:50,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Bhandari Hospital,11,7:51,9:51,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Vijay Nagar Thana,12,7:55,9:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Hotel Redisson,13,7:56,9:56,,,,,July 2015 timetable; blank means no legible time supplied
+G-36,MP-09 FA-4390,Shri Rajendra Choudhary,,,driver,,,active,July 2015 Arrival Route - G-36,to_college,True,Acropolis College,14,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-46,MP-09 FA-5573,Shri Lakhan Thakur,,,driver,,,active,July 2015 Arrival Route - G-46,to_college,True,Vijay Nagar Thana,1,7:53,9:53,,,,,July 2015 timetable; blank means no legible time supplied
+G-46,MP-09 FA-5573,Shri Lakhan Thakur,,,driver,,,active,July 2015 Arrival Route - G-46,to_college,True,Hotel Redisson,2,7:55,9:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-46,MP-09 FA-5573,Shri Lakhan Thakur,,,driver,,,active,July 2015 Arrival Route - G-46,to_college,True,Acropolis College,3,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-5,MP-09 FA-0476,Shri Ishtikhar Hussain,,,driver,,,active,July 2015 Arrival Route - G-5,to_college,True,Bapat Chouraha (Start),1,7:48,9:48,,,,,July 2015 timetable; blank means no legible time supplied
+G-5,MP-09 FA-0476,Shri Ishtikhar Hussain,,,driver,,,active,July 2015 Arrival Route - G-5,to_college,True,Acropolis College,2,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Niranjanpur Chouraha (Start),1,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Nyay Nagar Bridge,2,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Scheme No. 54 Main Road,3,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Rajshree Hospital,4,7:31,9:31,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Food Land,5,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Sica School,6,7:34,9:34,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Ashish Nursing Home,7,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Scheme No. 74 Main Road,8,7:36,9:36,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Hotel Infinity (Bombay Hospital Chouraha),9,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Anurag Nagar Petrol Pump Ring Road,10,7:33,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Rambabu Paratha Wala Gulab Bag,11,7:35,7:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,BCM Heights,12,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Satsai Chouraha,13,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,In Front of Shalimar Township,14,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Mahindra Motor,15,7:46,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Honda City,16,7:47,9:47,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Dewas Naka,17,7:48,9:48,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Patel Motors,18,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Panchvati,19,7:52,9:52,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Telawali Chanda,20,7:53,9:53,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Mangliya Village,21,7:58,9:58,,,,,July 2015 timetable; blank means no legible time supplied
+G-13,MP-09 FA-1054,Shri Ranjeet Patel,,,driver,,,active,July 2015 Arrival Route - G-13,to_college,True,Acropolis College,22,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Nepaniya City Bus Stop (Start),1,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Samar Park,2,7:27,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Tulsi Nagar,3,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Mahalaxmi Nagar,4,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Hotel Infinity (Bombay Hospital Chouraha),5,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,BCM Heights,6,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Satsai Chouraha,7,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,In Front of Shalimar Township,8,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Mahindra Motor,9,7:46,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Scheme No. 78 Nai Sadak,10,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Dewas Naka,11,7:48,9:48,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Patel Motors,12,7:50,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-40,MP-09 FA-4891,Shri Rajesh Patel,,,driver,,,active,July 2015 Arrival Route - G-40,to_college,True,Acropolis College,13,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-24,MP-09 FA-4891,Shri Champalal,,,driver,,,active,July 2015 Arrival Route - G-24,to_college,True,Scheme No. 78 Nai Sadak,1,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-24,MP-09 FA-4891,Shri Champalal,,,driver,,,active,July 2015 Arrival Route - G-24,to_college,True,Acropolis College,2,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Bhamori Plaza (Start),1,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Astha Talkies,2,7:27,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Patnipura Chouraha,3,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Patnipura,4,7:36,9:36,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,LIG Square (Start),5,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Press Complex,6,7:39,7:39,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Malviya Nagar Chouraha,7,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Rasoma Chouraha,8,7:41,9:41,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Vijay Nagar RTO Office,9,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Hotel Redison Chouraha,10,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Bypass,11,7:50,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-48,MP-09 FA-5574,Shri Nilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-48,to_college,True,Acropolis College,12,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Bhandari Bridge Thana (Start),1,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Subhash Nagar,2,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Pardeshipura,3,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Nanda Nagar Teen Puliya,4,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Nanda Nagar,5,7:34,9:34,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Patnipura,6,7:31,9:31,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Atal Dwar,7,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Christian Eminent School,8,7:34,9:34,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,LIG Square (Start),9,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Vijay Nagar RTO Office,10,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Hotel Redison Chouraha,11,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Bypass,12,7:50,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-32,MP-09 FA-4386,Shri Vikram Patel,,,driver,,,active,July 2015 Arrival Route - G-32,to_college,True,Acropolis College,13,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-33,MP-09 FA-4388,Shri Prahlad Makwana,,,driver,,,active,July 2015 Arrival Route - G-33,to_college,True,LIG Square (Start),1,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-33,MP-09 FA-4388,Shri Prahlad Makwana,,,driver,,,active,July 2015 Arrival Route - G-33,to_college,True,Vijay Nagar RTO Office,2,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-33,MP-09 FA-4388,Shri Prahlad Makwana,,,driver,,,active,July 2015 Arrival Route - G-33,to_college,True,Hotel Redison Chouraha,3,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-33,MP-09 FA-4388,Shri Prahlad Makwana,,,driver,,,active,July 2015 Arrival Route - G-33,to_college,True,Acropolis College,4,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Navlakha Bus Stand (Start),1,7:15,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,GPO Chouraha Petrol Pump,2,7:18,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Jaora Compound (BJP Office),3,7:20,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,M.Y. Chauraha,4,7:22,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Mahatma Gandhi Medical College,5,7:24,9:44,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Palasia Chouraha (Petrol Pump),6,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Badwani Plaza,7,7:30,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Patrakar Chouraha,8,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Kanadia Road Sabji Mandi,9,7:32,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Telephone Chouraha,10,7:33,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Bengali Chouraha,11,7:35,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Vaibhav Nagar Chouraha,12,7:38,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Sanchar Nagar,13,7:40,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Manavta Nagar Chouraha,14,7:41,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Kanadiya Bypass,15,7:42,9:47,,,,,July 2015 timetable; blank means no legible time supplied
+G-50,MP-09 FA-5570,Shri Akhilesh Patel,,,driver,,,active,July 2015 Arrival Route - G-50,to_college,True,Acropolis College,16,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Sentpoll School (Start),1,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Shivaji Vatika,2,7:23,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Mahatma Gandhi Medical College,3,7:24,9:24,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Kanadia Road Sabji Mandi,4,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Telephone Chouraha,5,7:33,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Bengali Chouraha,6,7:35,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Vaibhav Nagar Chouraha,7,7:38,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Sanchar Nagar,8,7:40,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Manavta Nagar Chouraha,9,7:41,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Kanadiya Bypass,10,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-42,MP-09 FA-4893,Shri Jagdeesh Jatwa,,,driver,,,active,July 2015 Arrival Route - G-42,to_college,True,Acropolis College,11,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Geeta Bhawan Chouraha (Start),1,7:25,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Palasia Chouraha (Petrol Pump),2,7:28,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Patrakar Chouraha,3,7:30,9:34,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Kanadia Road Sabji Mandi,4,7:32,9:36,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Bengali Chouraha,5,7:35,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Vaibhav Nagar Chouraha,6,7:38,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Sanchar Nagar,7,7:40,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Manavta Nagar Chouraha,8,7:41,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Kanadiya Bypass,9,7:42,9:52,,,,,July 2015 timetable; blank means no legible time supplied
+G-35,MP-09 FA-4389,Shri Rajendra Rajpoot,,,driver,,,active,July 2015 Arrival Route - G-35,to_college,True,Acropolis College,10,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Tilak Nagar Jain Mandir (Start),1,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Mahavir Nagar,2,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Telephone Chouraha,3,7:33,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Bengali Chouraha,4,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Adarsh Shishu Viahar School,5,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Vaibhav Nagar Chouraha,6,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Sanchar Nagar,7,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Manavta Nagar Chouraha,8,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Columbia Convent School,9,7:43,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Bicholi Bypass,10,7:44,9:44,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Kanadiya Bypass,11,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-6,MP-09 FA-0473,Shri Babulal Patel,,,driver,,,active,July 2015 Arrival Route - G-6,to_college,True,Acropolis College,12,8:10,10:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Telephone Nagar Tempo Stand (Start),1,7:25,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Mahavir Nagar,2,7:30,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Telephone Chouraha,3,7:33,9:48,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Bengali Chouraha,4,7:35,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Adarsh Shishu Viahar School,5,7:38,9:53,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Columbia Convent School,6,7:40,9:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Bicholi Bypass,7,7:42,9:57,,,,,July 2015 timetable; blank means no legible time supplied
+G-19,MP-09 FA-1519,Shri Anil Choudhary,,,driver,,,active,July 2015 Arrival Route - G-19,to_college,True,Acropolis College,8,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Acropolis College (Initial/Start),1,6:00,8:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Jhinsi Chouraha (Start),2,7:05,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Nilkhankh Colony Chouraha (Badwani Chowki),3,7:08,9:18,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Imli Bazar,4,7:10,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Rambag Chouraha,5,7:12,9:22,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Malhar Ashram,6,7:13,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Rambag Lokhandepul,7,7:14,9:24,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Nagar Nigam Chouraha,8,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Chikmangalu Chouraha (Jail Road),9,7:18,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Rajkumar Bridge,10,7:20,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Vallabh Nagar (Starting Point),11,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Regal Chouraha,12,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Rajani Bhawan M.G. Road,13,7:31,9:41,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Infront of T.I.,14,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Indraprasta Tower,15,7:33,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Palasia Chouraha Thana,16,7:35,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Saket Pan Corner,17,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Anand Bazar,18,7:38,9:48,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Chandralok Chouraha,19,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Khajrana Chouraha,20,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Khajarana Mandir,21,7:43,9:53,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Zum Zum Chouraha,22,7:47,9:57,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,MR-9 Petrol Pump,23,7:50,10:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-43,MP-09 FA-1689,Shri Anand Malviya,,,driver,,,active,July 2015 Arrival Route - G-43,to_college,True,Acropolis College,24,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-23,MP-09 FA-4894,Shri Lalji Malviya,,,driver,,,active,July 2015 Arrival Route - G-23,to_college,True,Acropolis College (Initial/Start),1,6:00,8:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-23,MP-09 FA-4894,Shri Lalji Malviya,,,driver,,,active,July 2015 Arrival Route - G-23,to_college,True,Palasia Chouraha Thana,2,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-23,MP-09 FA-4894,Shri Lalji Malviya,,,driver,,,active,July 2015 Arrival Route - G-23,to_college,True,Anand Bazar,3,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-23,MP-09 FA-4894,Shri Lalji Malviya,,,driver,,,active,July 2015 Arrival Route - G-23,to_college,True,Acropolis College,4,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Acropolis College (Initial/Start),1,6:00,8:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Six Bunglow Sitala Mata Mandir (Start),2,7:15,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Reliance Fresh Manik Bagh,3,7:17,9:17,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Palsikar Chouraha (Start),4,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Manik Bagh Bridge,5,7:22,9:22,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Khatiwala Tank,6,7:24,9:24,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Tower Chouraha,7,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Sapna Sangeeta,8,7:26,9:26,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Lotus,9,7:27,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Agrasen Chouraha,10,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Azad Nagar Chouraha,11,7:33,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Musakhedi Chouraha Inside,12,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Daily College,13,7:36,9:36,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Agriculture College Chouraha,14,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Piplihana Chouraha,15,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Agrawal Public School,16,7:41,9:41,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Scheme No. 140,17,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Bicholi Bypass Road,18,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-11,MP-09 FA-1052,Shri Ramchander Baloniya,,,driver,,,active,July 2015 Arrival Route - G-11,to_college,True,Acropolis College,19,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Acropolis College (Initial/Start),1,6:00,8:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Palsikar Chouraha (Start),2,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Tower Chouraha,3,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Sapna Sangeeta,4,7:26,9:26,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Lotus,5,7:27,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Agrasen Chouraha,6,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Piplihana Chouraha,7,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Bicholi Bypass Road,8,7:43,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-8,MP-09 FA-0472,Shri Chander Singh,,,driver,,,active,July 2015 Arrival Route - G-8,to_college,True,Acropolis College,9,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Bada Nagda (Start),1,6:35,8:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Pal Nagar,2,6:40,8:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Anatpura,3,6:50,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Shankargarh,4,6:50,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Balgarh,5,7:00,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Stand Doss Bunglow,6,7:10,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Mera Bawri,7,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Lal Gate Saiyaji Dwar,8,7:22,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-12,MP-09 FA-1053,Shri Shankar Patel,,,driver,,,active,July 2015 Arrival Route - G-12,to_college,True,Acropolis College,9,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Bada Nagda (Start),1,6:35,8:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Pal Nagar,2,6:45,8:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Rajoda Jail,3,6:55,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Bhopal Chouraha,4,6:58,9:08,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Hotel Natraj,5,7:00,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Bus Stand,6,7:05,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Gajra Gear,7,7:10,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,BNP Gate,8,7:15,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Steel Tube,9,7:25,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Kapoor Dairy,10,7:27,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Lal Gate A.B. Road,11,7:28,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Ujjain Chouraha,12,7:30,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Lal Gate Saiyaji Dwar,13,7:35,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Van Mandal,14,7:25,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Vikas Nagar,15,7:29,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Bawadia,16,7:31,9:41,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Shipra,17,7:45,9:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-27,MP-09 FA-3043,Shri Ganesh Patel,,,driver,,,active,July 2015 Arrival Route - G-27,to_college,True,Acropolis College,18,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Bridge Ujjain Road,1,6:45,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Singavada,2,6:55,9:02,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Nagukhedi,3,7:00,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Trilok Nagar,4,7:05,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Itava,5,7:07,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Bhima Hospital,6,7:09,9:18,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Saraswati Shishu Mandir,7,7:15,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Jain Mandir Mukarji Nagar,8,7:16,9:21,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Mukerjee Nagar Railway Crossing,9,7:18,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Civil Line (Collector Bunglow),10,7:20,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Lal Gate Saiyaji Dwar,11,7:20,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-31,MP-09 FA-3946,Shri Dinesh Patel,,,driver,,,active,July 2015 Arrival Route - G-31,to_college,True,Acropolis College,12,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Bridge Ujjain Road,1,6:45,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Nagukhedi,2,7:00,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Trilok Nagar,3,7:05,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Itava,4,7:07,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Bhima Hospital,5,7:09,9:18,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Saraswati Shishu Mandir,6,7:15,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Jain Mandir Mukarji Nagar,7,7:16,9:21,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Mukerjee Nagar Railway Crossing,8,7:18,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Civil Line (Collector Bunglow),9,7:20,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Lal Gate Saiyaji Dwar,10,7:20,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-45,MP-09 FA-4896,Shri Azamat Ali,,,driver,,,active,July 2015 Arrival Route - G-45,to_college,True,Acropolis College,11,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Radha Ganj (Start),1,7:00,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Ram Rahim Chauraha,2,7:02,9:02,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Chamunda Puri,3,7:05,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Inside BNP Gate,4,7:10,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Awas Nagar Gate,5,7:15,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,BNP Thana (Start),6,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Anaj Mandi,7,7:23,9:23,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Vishram Bagh,8,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Bhopal Chouraha (Start),9,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Hotel Natraj,10,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Bus Stand,11,7:31,9:31,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Ujjain Chouraha,12,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Lal Gate Saiyaji Dwar,13,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Van Mandal,14,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Ram Nagar,15,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Apex Hospital,16,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Jawahar Nagar,17,7:43,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Kela Devi,18,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Vikas Nagar,19,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Bavadiya,20,7:46,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Amuna,21,7:47,9:47,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Rasalpur,22,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Lohar Pipliya,23,7:49,9:49,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Shipra,24,7:55,9:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Dakachiya,25,8:00,10:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-20,MP-09 FA-1514,Shri Shriram Rawat,,,driver,,,active,July 2015 Arrival Route - G-20,to_college,True,Acropolis College,26,8:10,10:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Start Pura (Mahakal Mandir),1,6:40,8:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Bilawali,2,6:45,8:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Jamuna Nagar,3,6:55,8:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Bypass,4,7:00,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Tulja Vihar,5,7:02,9:02,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Awas Nagar Gate,6,7:05,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,BNP Thana (Start),7,7:10,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Anaj Mandi,8,7:13,9:13,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Vishram Bagh,9,7:15,9:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Bhopal Chouraha (Start),10,7:18,9:18,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Hotel Natraj,11,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Bus Stand,12,7:21,9:21,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Lal Gate Saiyaji Dwar,13,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Van Mandal,14,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Ram Nagar,15,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Shipra,16,7:50,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Dakachiya,17,7:55,9:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-29,MP-09 FA-3947,Shri Madhav S. Dhakad,,,driver,,,active,July 2015 Arrival Route - G-29,to_college,True,Acropolis College,18,8:10,10:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,BNP Thana (Start),1,7:20,9:20,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Bhopal Chouraha (Start),2,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Nahar Darwaja,3,7:26,9:26,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Nayapura,4,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Hotel Natraj,5,7:31,9:31,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Bus Stand,6,7:33,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Ujjain Chouraha,7,7:33,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Lal Gate Saiyaji Dwar,8,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Van Mandal,9,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Ram Nagar,10,7:38,9:38,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Apex Hospital,11,7:35,9:35,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Jawahar Nagar,12,7:36,9:36,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Kela Devi,13,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Vikas Nagar,14,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Bavadiya,15,7:43,9:43,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Amuna,16,7:47,9:47,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Rasalpur,17,7:48,9:48,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Lohar Pipliya,18,7:49,9:49,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Shipra,19,7:49,9:49,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Arjun Badoda,20,7:56,9:56,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Dakachiya,21,8:01,10:01,,,,,July 2015 timetable; blank means no legible time supplied
+G-10,MP-09 FA-1036,Shri Omprakash Patel,,,driver,,,active,July 2015 Arrival Route - G-10,to_college,True,Acropolis College,22,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Bhopal Chouraha (Start),1,7:25,9:25,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Bus Stand,2,7:27,9:27,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Ujjain Chouraha,3,7:28,9:28,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Lal Gate Saiyaji Dwar,4,7:30,9:30,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Van Mandal,5,7:32,9:32,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Ram Nagar,6,7:33,9:33,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Kela Devi,7,7:37,9:37,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Vikas Nagar,8,7:40,9:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Bavadiya,9,7:42,9:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Amuna,10,7:45,9:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Rasalpur,11,7:46,9:46,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Lohar Pipliya,12,7:48,9:48,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Shipra,13,7:50,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Arjun Badoda,14,7:55,9:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Dakachiya,15,8:00,10:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-44,MP-09 FA-4895,Shri Mukesh Patel,,,driver,,,active,July 2015 Arrival Route - G-44,to_college,True,Acropolis College,16,8:10,10:15,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Chamunda Mata Mandir (Near Indore Gate) (Start),1,6:40,8:40,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Ghantaghar (Tower Chouraha),2,6:42,8:42,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Teen Batti Chouraha,3,6:45,8:45,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Keral Taal,4,6:50,8:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Hrishi Nagar,5,6:55,8:55,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Mahananda,6,6:58,8:58,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Circuit House,7,7:00,9:00,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Naag Jhiri,8,7:05,9:05,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Sethi Nagar,9,7:08,9:08,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Rukmani Bazaz,10,7:10,9:10,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Naraval,11,7:12,9:12,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Dewas,12,7:50,9:50,,,,,July 2015 timetable; blank means no legible time supplied
+G-28,MP-09 FA-3037,Shri Pappu Prajapat,95755-03760,,driver,,,active,July 2015 Arrival Route - G-28,to_college,True,Acropolis College,13,,10:10,,,,,July 2015 timetable; blank means no legible time supplied

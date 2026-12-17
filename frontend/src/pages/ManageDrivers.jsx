@@ -148,6 +148,8 @@ const ManageDrivers = () => {
   const [selectedIds, setSelectedIds] = useState(new Set());
   const [selectionMode, setSelectionMode] = useState(false);
   const [bulkConfirm, setBulkConfirm] = useState(false);
+  const [clearAllOpen, setClearAllOpen] = useState(false);
+  const [clearingAll, setClearingAll] = useState(false);
 
   const loadDrivers = async () => {
     setLoading(true);
@@ -246,11 +248,11 @@ const ManageDrivers = () => {
     const ids = [...selectedIds];
     setBulkConfirm(false);
     let deleted = 0;
-    for (const id of ids) {
-      try {
-        await api.delete(`/admin/drivers/${id}`);
-        deleted++;
-      } catch { /* skip failures */ }
+    const chunkSize = 20;
+    for (let i = 0; i < ids.length; i += chunkSize) {
+      const chunk = ids.slice(i, i + chunkSize);
+      const results = await Promise.allSettled(chunk.map((id) => api.delete(`/admin/drivers/${id}`)));
+      deleted += results.filter((r) => r.status === 'fulfilled').length;
     }
     toast.success(`${deleted} driver${deleted !== 1 ? 's' : ''} deleted`);
     exitSelection();
@@ -302,6 +304,15 @@ const ManageDrivers = () => {
             <p className="text-sm text-gray-500 mt-1">Manage your fleet drivers</p>
           </div>
           <div className="flex gap-2 sm:w-auto w-full">
+            {drivers.length > 0 && !selectionMode && (
+              <button
+                onClick={() => setClearAllOpen(true)}
+                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-red-200 bg-red-50 text-red-600 hover:bg-red-100 font-medium transition sm:w-auto"
+              >
+                <Trash2 className="w-4 h-4" />
+                Clear All
+              </button>
+            )}
             <button
               onClick={() => { if (selectionMode) exitSelection(); else setSelectionMode(true); }}
               className={`flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border font-medium transition sm:w-auto ${selectionMode
@@ -576,6 +587,26 @@ const ManageDrivers = () => {
         confirmLabel="Delete All"
         onConfirm={handleBulkDelete}
         onCancel={() => setBulkConfirm(false)}
+      />
+      <ConfirmDialog
+        open={clearAllOpen}
+        title="Clear All Transport Data?"
+        message="This will permanently delete all drivers, buses, routes, stops, and student assignments. Admin accounts are preserved."
+        confirmLabel={clearingAll ? 'Clearing...' : 'Clear All'}
+        onConfirm={async () => {
+          setClearingAll(true);
+          try {
+            await api.delete('/admin/transport/clear-all?includeStudents=true');
+            toast.success('All transport records cleared');
+            setClearAllOpen(false);
+            loadDrivers();
+          } catch (error) {
+            toast.error(error.response?.data?.message || 'Failed to clear transport data');
+          } finally {
+            setClearingAll(false);
+          }
+        }}
+        onCancel={() => !clearingAll && setClearAllOpen(false)}
       />
     </main>
   );

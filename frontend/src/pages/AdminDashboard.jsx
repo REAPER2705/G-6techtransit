@@ -10,6 +10,7 @@ import {
 import AdminMap from '../components/AdminMap';
 import AcropolisLoader from '../components/AcropolisLoader';
 import CampusBusGraphic from '../components/CampusBusGraphic';
+import TransportCsvImport from '../components/TransportCsvImport';
 
 // ===== COMPONENTS =====
 
@@ -316,6 +317,9 @@ const AdminDashboard = () => {
             </div>
           </div>
         </section>
+
+        {/* Automated Transport CSV Import */}
+        <TransportCsvImport onImportComplete={fetchData} />
 
         {/* Active Trips & Events */}
         <section className="grid lg:grid-cols-2 gap-6">

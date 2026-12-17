@@ -23,8 +23,14 @@ const {
   createStudent,
   updateStudent,
   deleteStudent,
-  bulkUploadStudents
+  bulkUploadStudents,
+  clearAllStudents
 } = require('../controllers/studentAdminController');
+const {
+  previewTransportImport,
+  confirmTransportImport,
+  clearAllTransportData
+} = require('../controllers/transportImportController');
 const multer = require('multer');
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 5 * 1024 * 1024 } });
 
@@ -63,6 +69,10 @@ router.delete('/drivers/:id', deleteDriverAccount);
 router.get('/students', listStudents);
 router.post('/students', createStudent);
 router.post('/students/bulk-upload', upload.single('file'), bulkUploadStudents);
+router.delete('/students/clear-all', clearAllStudents);
+router.post('/transport/import/preview', upload.single('file'), previewTransportImport);
+router.post('/transport/import/confirm', upload.single('file'), confirmTransportImport);
+router.delete('/transport/clear-all', clearAllTransportData);
 router.put('/students/:id', updateStudent);
 router.delete('/students/:id', deleteStudent);
 
