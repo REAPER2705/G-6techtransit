@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useMapEvents } from 'react-leaflet';
 import { api } from '../utils/api';
 import { useAuth } from '../hooks/useAuth';
@@ -32,6 +32,7 @@ const StatusDot = ({ active }) => (
 const DriverDashboard = () => {
   const { user } = useAuth();
   const [trip, setTrip] = useState(null);
+  const [assignedBus, setAssignedBus] = useState(null);
   const [statusMessage, setStatusMessage] = useState('');
   const [showSosModal, setShowSosModal] = useState(false);
   const [sosMessage, setSosMessage] = useState('Bus Breakdown');
@@ -48,12 +49,45 @@ const DriverDashboard = () => {
     setDebugLog(prev => [`${new Date().toLocaleTimeString()} ${message}`, ...prev].slice(0, 20));
   };
 
+  const fetchAssignedBus = useCallback(async () => {
+    try {
+      const { data } = await api.get('/driver/bus');
+      setAssignedBus(data || null);
+    } catch {
+      // keep existing state on transient error
+    }
+  }, []);
+
+  const fetchAssignedBusRef = useRef(fetchAssignedBus);
+  useEffect(() => {
+    fetchAssignedBusRef.current = fetchAssignedBus;
+  }, [fetchAssignedBus]);
+
   const { socket, isConnected, emitLocation } = useSocket(
     useMemo(() => ({
       'trip:stop_arrived': (p) => addLog(`✅ ARRIVED: Stop ${p.stopIndex ?? ''}`),
       'trip:stop_left': (p) => addLog(`🚌 LEFT: Stop ${p.stopIndex ?? ''}`),
       'trip:location_update': () => addLog('📍 Location synced'),
-      'stats:live_visitors': setVisitorCount
+      'stats:live_visitors': setVisitorCount,
+      'route:created': () => {
+        fetchAssignedBusRef.current?.();
+        addLog('🗺️ Assigned route created');
+      },
+      'route:updated': () => {
+        fetchAssignedBusRef.current?.();
+        addLog('🗺️ Assigned route updated');
+      },
+      'route:deleted': () => {
+        fetchAssignedBusRef.current?.();
+        addLog('🗺️ Assigned route removed');
+      },
+      'bus:driver-assigned': () => {
+        fetchAssignedBusRef.current?.();
+        addLog('🚌 Bus assignment updated');
+      },
+      'auth:ready': () => {
+        fetchAssignedBusRef.current?.();
+      }
     }), [])
   );
 
@@ -65,7 +99,7 @@ const DriverDashboard = () => {
         const payload = {
           driverId: user?.id || user?._id,
           tripId: trip._id || trip.id,
-          busId: trip?.bus?._id || trip?.bus?.id || trip?.bus || user?.assignedBusId,
+          busId: trip?.bus?._id || trip?.bus?.id || trip?.bus || assignedBus?._id || user?.assignedBusId,
           lat: position.lat,
           lng: position.lng,
           accuracy: position.accuracy,
@@ -92,8 +126,9 @@ const DriverDashboard = () => {
     };
   }, []);
 
-  // Fetch active trip
+  // Fetch assigned bus & active trip
   useEffect(() => {
+    fetchAssignedBus();
     const fetchTrip = async () => {
       try {
         const { data } = await api.get('/trips/active');
@@ -101,15 +136,16 @@ const DriverDashboard = () => {
       } catch { }
     };
     fetchTrip();
-  }, []);
+  }, [fetchAssignedBus]);
 
   const handleStartTrip = async () => {
-    if (!user?.assignedBusId) {
+    const targetBusId = assignedBus?._id || user?.assignedBusId;
+    if (!targetBusId) {
       setStatusMessage('No bus assigned. Contact admin.');
       return;
     }
     try {
-      const { data } = await api.post('/trips/start', { busId: user.assignedBusId });
+      const { data } = await api.post('/trips/start', { busId: targetBusId });
       setTrip(data);
       refreshSocketAuth();
       requestWakeLock();
@@ -269,7 +305,7 @@ const DriverDashboard = () => {
                 {!trip ? (
                   <button
                     onClick={handleStartTrip}
-                    disabled={!user?.assignedBusId}
+                    disabled={!assignedBus?._id && !user?.assignedBusId}
                     className="dd-btn dd-btn-start"
                   >
                     <Play className="w-5 h-5" />
@@ -422,8 +458,9 @@ const DriverDashboard = () => {
             <div className="dd-card-animate">
               <DriverMap
                 lastPosition={isSimulationMode ? simulatedPosition : lastPosition}
-                busId={trip?.bus?._id || trip?.bus}
-                route={trip?.route}
+                busId={trip?.bus?._id || trip?.bus || assignedBus?._id}
+                bus={assignedBus || trip?.bus}
+                route={trip?.route || assignedBus?.route}
               >
                 {isSimulationMode && <MapClickSimulator onLocationUpdate={handleManualLocation} />}
               </DriverMap>

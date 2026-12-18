@@ -10,6 +10,12 @@ const StudentAssignment = require('../models/StudentAssignment');
 const User = require('../models/User');
 const { hashPassword } = require('./authController');
 const { DEFAULT_SEG_SEC } = require('../config/constants');
+const {
+  emitToUsers,
+  notifyRouteChange,
+  notifyBusDriverAssigned,
+  notifyAssignmentUpdated
+} = require('../utils/socketEvents');
 
 const DEFAULT_BUS_CAPACITY = 40;
 
@@ -796,6 +802,22 @@ const confirmTransportImport = async (req, res) => {
             { upsert: true, new: true, setDefaultsOnInsert: true }
           );
           summary.assignmentsUpserted += 1;
+
+          notifyAssignmentUpdated(req.app.get('io'), {
+            studentId: student._id,
+            assignment: { bus: bus._id, stop: stopId }
+          });
+        }
+
+        const io = req.app.get('io');
+        if (io) {
+          await notifyBusDriverAssigned(io, { bus });
+          await notifyRouteChange(io, {
+            event: createdRouteId ? 'route:created' : 'route:updated',
+            routeId: route._id,
+            route,
+            extraBusIds: [bus._id]
+          });
         }
 
         details.push({
@@ -864,6 +886,15 @@ const clearAllTransportData = async (req, res) => {
 
     const includeStudents = req.query.includeStudents === 'true' || req.body?.includeStudents === true;
 
+    const [affectedDrivers, affectedAssignments] = await Promise.all([
+      User.find({ role: 'driver' }, '_id').lean(),
+      StudentAssignment.find({}, 'student').lean()
+    ]);
+    const affectedUserIds = [
+      ...affectedDrivers.map((d) => d._id),
+      ...affectedAssignments.map((a) => a.student)
+    ];
+
     const [assignmentsRes, stopsRes, routesRes, busesRes, driversRes, studentsRes] = await Promise.all([
       StudentAssignment.deleteMany({}),
       Stop.deleteMany({}),
@@ -872,6 +903,15 @@ const clearAllTransportData = async (req, res) => {
       User.deleteMany({ role: 'driver' }),
       includeStudents ? User.deleteMany({ role: 'student' }) : Promise.resolve({ deletedCount: 0 })
     ]);
+
+    const io = req.app.get('io');
+    if (io) {
+      emitToUsers(io, affectedUserIds, 'route:deleted', {
+        cleared: true,
+        timestamp: Date.now()
+      });
+      io.to('admin_room').emit('route:deleted', { cleared: true, timestamp: Date.now() });
+    }
 
     return res.json({
       message: 'All transport records cleared.',

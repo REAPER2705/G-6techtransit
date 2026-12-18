@@ -604,6 +604,13 @@ const registerLocationHandlers = (io) => {
       try {
         const decoded = jwt.verify(token, JWT_SECRET);
         socket.user = decoded;
+        clearTimeout(authTimeout);
+        if (decoded?.id) {
+          socket.join(`user_${decoded.id}`);
+        }
+        if (decoded?.role === 'admin') {
+          socket.join('admin_room');
+        }
         socket.emit('auth:ready');
       } catch (error) {
         socket.emit('auth:error', { message: 'Invalid token' });

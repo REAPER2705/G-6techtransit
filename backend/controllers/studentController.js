@@ -3,6 +3,7 @@ const Trip = require('../models/Trip');
 const StudentAssignment = require('../models/StudentAssignment');
 const { getCachedTripState } = require('../inMemory/activeTrips');
 const Route = require('../models/Route');
+const { notifyAssignmentUpdated } = require('../utils/socketEvents');
 
 // Improved fallback: works with both stopId and sequence number
 const fallbackEtaMs = async ({ trip, targetStopId, targetStopSeq }) => {
@@ -54,7 +55,14 @@ const StopEvent = require('../models/StopEvent'); // Required
 
 const getAssignment = async (req, res) => {
   const assignment = await StudentAssignment.findOne({ student: req.user._id })
-    .populate('bus', 'name numberPlate lastKnownLocation')
+    .populate({
+      path: 'bus',
+      select: 'name numberPlate lastKnownLocation route driver isActive',
+      populate: [
+        { path: 'route' },
+        { path: 'driver', select: 'name phone username' }
+      ]
+    })
     .populate('stop');
 
   if (!assignment) {
@@ -63,7 +71,9 @@ const getAssignment = async (req, res) => {
 
   // Fetch recent events for the active trip of this bus
   let recentEvents = [];
-  const activeTrip = await Trip.findOne({ bus: assignment.bus._id, status: 'ONGOING' });
+  const activeTrip = assignment.bus
+    ? await Trip.findOne({ bus: assignment.bus._id, status: 'ONGOING' })
+    : null;
 
   if (activeTrip) {
     recentEvents = await StopEvent.find({ trip: activeTrip._id })
@@ -73,6 +83,25 @@ const getAssignment = async (req, res) => {
   }
 
   const response = assignment.toObject();
+  if (response.bus?.route) {
+    if (Array.isArray(response.bus.route.stops) && response.bus.route.stops.length > 0) {
+      response.bus.route.stops = [...response.bus.route.stops].sort(
+        (a, b) => (a.seq ?? a.sequence ?? 0) - (b.seq ?? b.sequence ?? 0)
+      );
+    } else {
+      const stopDocs = await Stop.find({ route: response.bus.route._id }).sort({ sequence: 1 }).lean();
+      response.bus.route.stops = stopDocs.map((s) => ({
+        _id: s._id,
+        name: s.name,
+        lat: s.latitude,
+        lng: s.longitude,
+        seq: s.sequence,
+        firstShiftArrival: s.firstShiftArrival,
+        secondShiftArrival: s.secondShiftArrival
+      }));
+    }
+  }
+  response.route = response.bus?.route || null;
   response.recentEvents = recentEvents;
 
   res.json(response);
@@ -322,6 +351,8 @@ const updateMyAssignment = async (req, res) => {
     // Populate for response
     await assignment.populate('bus', 'name numberPlate');
     await assignment.populate('stop');
+
+    notifyAssignmentUpdated(req.app.get('io'), { studentId: userId, assignment });
 
     res.json({
       message: 'Assignment updated',

@@ -196,7 +196,7 @@ const ManageDrivers = () => {
 
     try {
       if (editingDriver) {
-        await api.put(`/ admin / drivers / ${editingDriver._id} `, payload);
+        await api.put(`/admin/drivers/${editingDriver._id}`, payload);
         toast.success('Driver updated');
       } else {
         await api.post('/admin/drivers', payload);

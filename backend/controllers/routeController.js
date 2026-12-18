@@ -3,6 +3,7 @@ const Bus = require('../models/Bus');
 const Stop = require('../models/Stop');
 const StudentAssignment = require('../models/StudentAssignment');
 const { DEFAULT_SEG_SEC } = require('../config/constants');
+const { notifyRouteChange } = require('../utils/socketEvents');
 
 const toOptionalCoord = (val) => {
   if (val === null || val === undefined || val === '') return null;
@@ -89,6 +90,12 @@ const createRoute = async (req, res) => {
 
     await syncStopsForRoute(route._id, normalizedStops);
 
+    await notifyRouteChange(req.app.get('io'), {
+      event: 'route:created',
+      routeId: route._id,
+      route
+    });
+
     res.status(201).json(route);
   } catch (error) {
     console.error('createRoute error', error);
@@ -129,6 +136,11 @@ const updateRoute = async (req, res) => {
     }
 
     await route.save();
+    await notifyRouteChange(req.app.get('io'), {
+      event: 'route:updated',
+      routeId: route._id,
+      route
+    });
     res.json(route);
   } catch (error) {
     res.status(400).json({ message: error.message });
@@ -140,6 +152,13 @@ const deleteRoute = async (req, res) => {
   if (!route) {
     return res.status(404).json({ message: 'Route not found' });
   }
+
+  // Notify affected users before unlinking buses and deleting route
+  await notifyRouteChange(req.app.get('io'), {
+    event: 'route:deleted',
+    routeId: route._id,
+    route
+  });
 
   // Clean up associated stops and student assignments BEFORE deleting the route
   const routeStops = await Stop.find({ route: route._id }, '_id');

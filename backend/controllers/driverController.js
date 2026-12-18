@@ -29,7 +29,10 @@ const computeSnapshotEtaMinutes = ({ orderedStops = [], currentIndex = 0, target
 // Admin: create driver accounts quickly (password defaults to username when missing)
 const createDriverAccount = async (req, res) => {
   try {
-    const { username, password, name, phone } = req.body;
+    const username = typeof req.body.username === 'string' ? req.body.username.trim() : '';
+    const password = typeof req.body.password === 'string' ? req.body.password.trim() : '';
+    const name = typeof req.body.name === 'string' ? req.body.name.trim() : req.body.name;
+    const phone = typeof req.body.phone === 'string' ? req.body.phone.trim() : req.body.phone;
     const plainPassword = password || username;
     const hashedPassword = await bcrypt.hash(plainPassword, 10);
 
@@ -274,7 +277,36 @@ const getDriverAssignedBus = async (req, res) => {
     path: 'driverMeta.bus',
     populate: [{ path: 'route' }]
   });
-  res.json(driver?.driverMeta?.bus || null);
+
+  let bus = driver?.driverMeta?.bus || null;
+  if (!bus) {
+    bus = await Bus.findOne({ driver: req.user._id }).populate('route');
+  }
+  if (!bus) {
+    return res.json(null);
+  }
+
+  const busObj = bus.toObject ? bus.toObject() : bus;
+  if (busObj.route) {
+    if (Array.isArray(busObj.route.stops) && busObj.route.stops.length > 0) {
+      busObj.route.stops = [...busObj.route.stops].sort(
+        (a, b) => (a.seq ?? a.sequence ?? 0) - (b.seq ?? b.sequence ?? 0)
+      );
+    } else {
+      const stopDocs = await Stop.find({ route: busObj.route._id }).sort({ sequence: 1 }).lean();
+      busObj.route.stops = stopDocs.map((s) => ({
+        _id: s._id,
+        name: s.name,
+        lat: s.latitude,
+        lng: s.longitude,
+        seq: s.sequence,
+        firstShiftArrival: s.firstShiftArrival,
+        secondShiftArrival: s.secondShiftArrival
+      }));
+    }
+  }
+
+  res.json(busObj);
 };
 
 module.exports = {

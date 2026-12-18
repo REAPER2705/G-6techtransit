@@ -72,3 +72,65 @@ export const haversineDistance = (a, b) => {
   const c = 2 * Math.atan2(Math.sqrt(aVal), Math.sqrt(1 - aVal));
   return R * c;
 };
+
+const toFiniteCoord = (val) => {
+  if (val === null || val === undefined || val === '') return null;
+  const num = Number(val);
+  return Number.isFinite(num) ? num : null;
+};
+
+export const isValidCoord = (lat, lng) =>
+  typeof lat === 'number' &&
+  typeof lng === 'number' &&
+  Number.isFinite(lat) &&
+  Number.isFinite(lng) &&
+  Math.abs(lat) <= 90 &&
+  Math.abs(lng) <= 180 &&
+  !(lat === 0 && lng === 0);
+
+export const extractOrderedStops = (route) => {
+  if (!route || !Array.isArray(route.stops)) {
+    return { allStops: [], mappableStops: [] };
+  }
+
+  const allStops = route.stops
+    .map((stop, index) => {
+      if (!stop || typeof stop !== 'object') return null;
+      const seq = Number.isFinite(Number(stop.seq ?? stop.sequence))
+        ? Number(stop.seq ?? stop.sequence)
+        : index + 1;
+      const lat = toFiniteCoord(stop.lat ?? stop.latitude);
+      const lng = toFiniteCoord(stop.lng ?? stop.longitude);
+      const hasCoords = isValidCoord(lat, lng);
+      return {
+        _id: stop._id || `${seq}-${stop.name || index}`,
+        name: stop.name || `Stop ${seq}`,
+        seq,
+        lat,
+        lng,
+        hasCoords,
+        firstShiftArrival: stop.firstShiftArrival || '',
+        secondShiftArrival: stop.secondShiftArrival || ''
+      };
+    })
+    .filter(Boolean)
+    .sort((a, b) => a.seq - b.seq);
+
+  const mappableStops = allStops.filter((s) => s.hasCoords);
+  return { allStops, mappableStops };
+};
+
+export const extractRoutePolyline = (route, mappableStops = []) => {
+  if (Array.isArray(route?.geojson?.coordinates) && route.geojson.coordinates.length >= 2) {
+    const coords = route.geojson.coordinates
+      .map(([lng, lat]) => [toFiniteCoord(lat), toFiniteCoord(lng)])
+      .filter(([lat, lng]) => isValidCoord(lat, lng));
+    if (coords.length >= 2) return coords;
+  }
+
+  if (mappableStops.length >= 2) {
+    return mappableStops.map((s) => [s.lat, s.lng]);
+  }
+
+  return [];
+};

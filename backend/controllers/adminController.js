@@ -4,6 +4,7 @@ const StopEvent = require('../models/StopEvent');
 const StudentAssignment = require('../models/StudentAssignment');
 const User = require('../models/User');
 const { hashPassword } = require('./authController');
+const { notifyAssignmentUpdated } = require('../utils/socketEvents');
 
 // Admin: assign or reassign students to bus + stop
 const assignStudent = async (req, res) => {
@@ -49,6 +50,8 @@ const assignStudent = async (req, res) => {
         populate: { path: 'driver', select: 'name username' }
       })
       .populate('stop', 'name sequence');
+
+    notifyAssignmentUpdated(req.app.get('io'), { studentId: student._id, assignment });
 
     res.status(201).json(assignment);
   } catch (error) {
@@ -98,6 +101,11 @@ const updateAssignment = async (req, res) => {
       { path: 'stop', select: 'name sequence' }
     ]);
 
+    notifyAssignmentUpdated(req.app.get('io'), {
+      studentId: assignment.student?._id || assignment.student,
+      assignment
+    });
+
     res.json(assignment);
   } catch (error) {
     res.status(400).json({ message: error.message });
@@ -110,6 +118,10 @@ const deleteAssignment = async (req, res) => {
     if (!assignment) {
       return res.status(404).json({ message: 'Assignment not found' });
     }
+    notifyAssignmentUpdated(req.app.get('io'), {
+      studentId: assignment.student,
+      deleted: true
+    });
     res.json({ message: 'Assignment removed' });
   } catch (error) {
     console.error('deleteAssignment error:', error);

@@ -95,6 +95,7 @@ const StudentDashboard = () => {
 
   // State
   const [profile, setProfile] = useState(user);
+  const [assignedRoute, setAssignedRoute] = useState(null);
   const [busPosition, setBusPosition] = useState(null);
   const [stopInfo, setStopInfo] = useState(null);
   const [tripId, setTripId] = useState(null);
@@ -283,6 +284,24 @@ const StudentDashboard = () => {
       }
       fetchProfileRef.current?.();
     },
+    'route:created': () => {
+      fetchProfileRef.current?.();
+    },
+    'route:updated': () => {
+      fetchProfileRef.current?.();
+    },
+    'route:deleted': () => {
+      fetchProfileRef.current?.();
+    },
+    'assignment:updated': () => {
+      fetchProfileRef.current?.();
+    },
+    'bus:driver-assigned': () => {
+      fetchProfileRef.current?.();
+    },
+    'auth:ready': () => {
+      fetchProfileRef.current?.();
+    },
   }), [handleLocationUpdate, handleEtaUpdate, handleStopEvent]);
 
   const { socket, isConnected } = useSocket(socketHandlers);
@@ -295,11 +314,12 @@ const StudentDashboard = () => {
       const response = await api.get('/students/me').catch(() => api.get('/auth/me'));
       const data = response.data;
 
-      setProfile({ ...user, ...data });
-      setStopInfo(normalizeStop(data));
+      setProfile(data ? { ...user, ...data } : user);
+      setStopInfo(data ? normalizeStop(data) : null);
+      setAssignedRoute(data?.route || data?.bus?.route || null);
       // Don't overwrite bus position if redirect is active
       if (!redirectInfoRef.current) {
-        setBusPosition(normalizeLocation(normalizeBus(data)?.lastKnownLocation));
+        setBusPosition(data ? normalizeLocation(normalizeBus(data)?.lastKnownLocation) : null);
       }
 
       const tripRes = await api.get('/students/trip').catch(() => ({ data: null }));
@@ -853,7 +873,13 @@ const StudentDashboard = () => {
           <div className="sd-col-main">
             <div className="sd-map-wrap sd-card-animate" style={{ animationDelay: '0.12s' }}>
               <div className="sd-map-inner">
-                <StudentMap busPosition={busPosition} stopPosition={stopPosition} />
+                <StudentMap
+                  busPosition={busPosition}
+                  stopPosition={stopPosition}
+                  route={redirectInfo?.redirectedRoute || assignedRoute}
+                  assignedStop={stopInfo}
+                  bus={redirectInfo?.redirectedBus || profile?.bus}
+                />
               </div>
             </div>
 

@@ -1,6 +1,7 @@
 const Bus = require('../models/Bus');
 const User = require('../models/User');
 const Trip = require('../models/Trip');
+const { notifyBusDriverAssigned } = require('../utils/socketEvents');
 
 const assignDriverMeta = async (driverId, busId) => {
   if (!driverId) return;
@@ -26,6 +27,8 @@ const createBus = async (req, res) => {
     if (bus.driver) {
       await assignDriverMeta(bus.driver, bus._id);
     }
+
+    await notifyBusDriverAssigned(req.app.get('io'), { bus });
 
     res.status(201).json(bus);
   } catch (error) {
@@ -61,6 +64,12 @@ const updateBus = async (req, res) => {
       await assignDriverMeta(bus.driver, bus._id);
     }
 
+    await notifyBusDriverAssigned(req.app.get('io'), {
+      bus,
+      previousDriverId: previous?.driver,
+      previousRouteId: previous?.route
+    });
+
     res.json(bus);
   } catch (error) {
     res.status(400).json({ message: error.message });
@@ -85,6 +94,12 @@ const deleteBus = async (req, res) => {
     if (bus.driver) {
       await clearDriverMeta(bus.driver);
     }
+    await notifyBusDriverAssigned(req.app.get('io'), {
+      bus,
+      previousDriverId: bus.driver,
+      previousRouteId: bus.route,
+      deleted: true
+    });
     res.json({ message: 'Bus removed' });
   } catch (error) {
     console.error('deleteBus error:', error);
