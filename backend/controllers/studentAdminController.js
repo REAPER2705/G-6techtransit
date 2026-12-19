@@ -5,6 +5,7 @@ const Bus = require('../models/Bus');
 const Stop = require('../models/Stop');
 const Route = require('../models/Route');
 const { sendWelcomeEmail } = require('../utils/emailService');
+const { checkBusCapacity } = require('../utils/busCapacity');
 
 const scrubPassword = (userDoc) => {
   if (!userDoc) return userDoc;
@@ -38,6 +39,19 @@ const createStudent = async (req, res) => {
     });
     if (existingUser) {
       return res.status(409).json({ message: 'Roll number already registered' });
+    }
+
+    if (busId) {
+      const capCheck = await checkBusCapacity(busId);
+      if (!capCheck.allowed) {
+        return res.status(capCheck.status).json({
+          message: capCheck.message,
+          code: capCheck.code,
+          busName: capCheck.busName,
+          capacity: capCheck.capacity,
+          currentCount: capCheck.currentCount
+        });
+      }
     }
 
     const student = await User.create({

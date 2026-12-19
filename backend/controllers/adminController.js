@@ -5,6 +5,7 @@ const StudentAssignment = require('../models/StudentAssignment');
 const User = require('../models/User');
 const { hashPassword } = require('./authController');
 const { notifyAssignmentUpdated } = require('../utils/socketEvents');
+const { checkBusCapacity } = require('../utils/busCapacity');
 
 // Admin: assign or reassign students to bus + stop
 const assignStudent = async (req, res) => {
@@ -20,6 +21,16 @@ const assignStudent = async (req, res) => {
       if (!student) {
         return res.status(404).json({ message: 'Student not found' });
       }
+      const capCheck = await checkBusCapacity(busId, student._id);
+      if (!capCheck.allowed) {
+        return res.status(capCheck.status).json({
+          message: capCheck.message,
+          code: capCheck.code,
+          busName: capCheck.busName,
+          capacity: capCheck.capacity,
+          currentCount: capCheck.currentCount
+        });
+      }
       if (name && name !== student.name) {
         student.name = name;
         await student.save();
@@ -27,6 +38,16 @@ const assignStudent = async (req, res) => {
     } else {
       const normalizedRoll = rollNumber.trim();
       student = await User.findOne({ username: normalizedRoll });
+      const capCheck = await checkBusCapacity(busId, student?._id || null);
+      if (!capCheck.allowed) {
+        return res.status(capCheck.status).json({
+          message: capCheck.message,
+          code: capCheck.code,
+          busName: capCheck.busName,
+          capacity: capCheck.capacity,
+          currentCount: capCheck.currentCount
+        });
+      }
       if (!student) {
         const hashedPassword = await hashPassword(normalizedRoll);
         student = await User.create({
@@ -85,6 +106,20 @@ const updateAssignment = async (req, res) => {
     }
 
     const { studentId, busId, stopId } = req.body;
+    const targetBusId = busId || assignment.bus;
+    const targetStudentId = studentId || assignment.student;
+    if (targetBusId) {
+      const capCheck = await checkBusCapacity(targetBusId, targetStudentId);
+      if (!capCheck.allowed) {
+        return res.status(capCheck.status).json({
+          message: capCheck.message,
+          code: capCheck.code,
+          busName: capCheck.busName,
+          capacity: capCheck.capacity,
+          currentCount: capCheck.currentCount
+        });
+      }
+    }
     if (studentId) assignment.student = studentId;
     if (busId) assignment.bus = busId;
     if (stopId) assignment.stop = stopId;

@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import toast from 'react-hot-toast';
 import { api } from '../utils/api';
 import Drawer from '../components/Drawer';
@@ -125,6 +125,7 @@ const AssignStudents = () => {
   const [drawerStops, setDrawerStops] = useState([]);
   const [editingAssignment, setEditingAssignment] = useState(null);
   const [confirmState, setConfirmState] = useState({ open: false, target: null });
+  const [busFullModal, setBusFullModal] = useState({ open: false, message: '' });
   const [showAssignForm, setShowAssignForm] = useState(false);
 
   const extractId = (entity) => {
@@ -229,6 +230,21 @@ const AssignStudents = () => {
       payload.name = quickStudent.name.trim();
     }
 
+    const targetBus = buses.find((b) => b._id === formBusId);
+    const targetCap = Number(targetBus?.capacity) > 0 ? Number(targetBus.capacity) : 40;
+    const existingAssignment = formMode === 'existing'
+      ? assignments.find((a) => extractId(a.student) === selectedStudentId)
+      : null;
+    const alreadyOnSameBus = existingAssignment && extractId(existingAssignment.bus) === formBusId;
+    const currentAssigned = assignmentsPerBus[formBusId] || 0;
+
+    if (!alreadyOnSameBus && currentAssigned >= targetCap) {
+      const msg = `Bus ${targetBus?.name || ''} is full (${currentAssigned}/${targetCap}). Please assign a different bus.`.replace(/\s+/g, ' ').trim();
+      setBusFullModal({ open: true, message: msg });
+      toast.error(msg);
+      return;
+    }
+
     try {
       await api.post('/admin/assignments', payload);
       toast.success('Student assigned');
@@ -239,7 +255,12 @@ const AssignStudents = () => {
       loadAssignments();
       setShowAssignForm(false);
     } catch (error) {
-      toast.error(error.response?.data?.message || 'Unable to assign student');
+      const data = error.response?.data;
+      const msg = data?.message || 'Unable to assign student';
+      if (data?.code === 'BUS_FULL' || msg.toLowerCase().includes('bus is full') || msg.toLowerCase().includes('is full')) {
+        setBusFullModal({ open: true, message: msg });
+      }
+      toast.error(msg);
     }
   };
 
@@ -272,6 +293,19 @@ const AssignStudents = () => {
       toast('Select both a bus and stop', { icon: '⚠️' });
       return;
     }
+
+    const targetBus = buses.find((b) => b._id === drawerForm.busId);
+    const targetCap = Number(targetBus?.capacity) > 0 ? Number(targetBus.capacity) : 40;
+    const alreadyOnSameBus = extractId(editingAssignment.bus) === drawerForm.busId;
+    const currentAssigned = assignmentsPerBus[drawerForm.busId] || 0;
+
+    if (!alreadyOnSameBus && currentAssigned >= targetCap) {
+      const msg = `Bus ${targetBus?.name || ''} is full (${currentAssigned}/${targetCap}). Please assign a different bus.`.replace(/\s+/g, ' ').trim();
+      setBusFullModal({ open: true, message: msg });
+      toast.error(msg);
+      return;
+    }
+
     try {
       await api.put(`/admin/assignments/${editingAssignment._id}`, {
         busId: drawerForm.busId,
@@ -282,7 +316,12 @@ const AssignStudents = () => {
       setEditingAssignment(null);
       loadAssignments();
     } catch (error) {
-      toast.error(error.response?.data?.message || 'Unable to update assignment');
+      const data = error.response?.data;
+      const msg = data?.message || 'Unable to update assignment';
+      if (data?.code === 'BUS_FULL' || msg.toLowerCase().includes('is full')) {
+        setBusFullModal({ open: true, message: msg });
+      }
+      toast.error(msg);
     }
   };
 
@@ -417,11 +456,16 @@ const AssignStudents = () => {
                   required
                 >
                   <option value="">Select bus</option>
-                  {buses.map((bus) => (
-                    <option key={bus._id} value={bus._id}>
-                      {bus.name} ({assignmentsPerBus[bus._id] || 0} assigned)
-                    </option>
-                  ))}
+                  {buses.map((bus) => {
+                    const count = assignmentsPerBus[bus._id] || 0;
+                    const cap = bus.capacity || 40;
+                    const isFull = count >= cap;
+                    return (
+                      <option key={bus._id} value={bus._id}>
+                        {bus.name} ({count}/{cap}{isFull ? ' - Full' : ''})
+                      </option>
+                    );
+                  })}
                 </select>
                 <select
                   value={formStopId}
@@ -485,9 +529,16 @@ const AssignStudents = () => {
               className="px-4 py-2.5 rounded-xl bg-slate-800/50 border border-white/5 text-white focus:outline-none focus:border-orange-500/50"
             >
               <option value="all">All buses</option>
-              {buses.map((bus) => (
-                <option key={bus._id} value={bus._id}>{bus.name}</option>
-              ))}
+              {buses.map((bus) => {
+                const count = assignmentsPerBus[bus._id] || 0;
+                const cap = bus.capacity || 40;
+                const isFull = count >= cap;
+                return (
+                  <option key={bus._id} value={bus._id}>
+                    {bus.name} ({count}/{cap}{isFull ? ' - Full' : ''})
+                  </option>
+                );
+              })}
             </select>
           </div>
         </div>
@@ -554,9 +605,16 @@ const AssignStudents = () => {
               required
             >
               <option value="">Select bus</option>
-              {buses.map((bus) => (
-                <option key={bus._id} value={bus._id}>{bus.name}</option>
-              ))}
+              {buses.map((bus) => {
+                const count = assignmentsPerBus[bus._id] || 0;
+                const cap = bus.capacity || 40;
+                const isFull = count >= cap;
+                return (
+                  <option key={bus._id} value={bus._id}>
+                    {bus.name} ({count}/{cap}{isFull ? ' - Full' : ''})
+                  </option>
+                );
+              })}
             </select>
           </div>
           <div>
@@ -587,6 +645,32 @@ const AssignStudents = () => {
         onConfirm={confirmDelete}
         onCancel={() => setConfirmState({ open: false, target: null })}
       />
+
+      {/* Bus Full Popup */}
+      {busFullModal.open && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+          <div className="w-full max-w-md rounded-2xl border border-amber-500/30 bg-slate-900 p-6 shadow-2xl">
+            <div className="flex items-center gap-3 mb-3">
+              <div className="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center">
+                <AlertCircle className="w-6 h-6 text-amber-400" />
+              </div>
+              <h3 className="text-lg font-bold text-white">Bus is Full</h3>
+            </div>
+            <p className="text-sm text-slate-300 mb-5">
+              {busFullModal.message || 'This bus is full. Please assign a different bus.'}
+            </p>
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={() => setBusFullModal({ open: false, message: '' })}
+                className="px-4 py-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold transition"
+              >
+                Choose Different Bus
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   );
 };

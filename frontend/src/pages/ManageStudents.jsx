@@ -148,6 +148,7 @@ const ManageStudents = () => {
   const [editingStudent, setEditingStudent] = useState(null);
   const [form, setForm] = useState(blankForm);
   const [confirmState, setConfirmState] = useState({ open: false, target: null });
+  const [busFullModal, setBusFullModal] = useState({ open: false, message: '' });
   const [loading, setLoading] = useState(true);
   // CSV Upload state
   const [csvModalOpen, setCsvModalOpen] = useState(false);
@@ -237,7 +238,12 @@ const ManageStudents = () => {
       setForm(blankForm);
       loadStudents();
     } catch (error) {
-      toast.error(error.response?.data?.message || 'Unable to save student');
+      const data = error.response?.data;
+      const msg = data?.message || 'Unable to save student';
+      if (data?.code === 'BUS_FULL' || msg.toLowerCase().includes('is full')) {
+        setBusFullModal({ open: true, message: msg });
+      }
+      toast.error(msg);
     }
   };
 
@@ -1000,6 +1006,26 @@ const ManageStudents = () => {
         }}
         onCancel={() => !clearingAll && setClearAllOpen(false)}
       />
+
+      {busFullModal.open && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+          <div className="w-full max-w-md rounded-2xl border border-amber-500/30 bg-white p-6 shadow-2xl">
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Bus is Full</h3>
+            <p className="text-sm text-gray-600 mb-5">
+              {busFullModal.message || 'This bus is full. Please assign a different bus.'}
+            </p>
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={() => setBusFullModal({ open: false, message: '' })}
+                className="px-4 py-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold transition"
+              >
+                Choose Different Bus
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   );
 };

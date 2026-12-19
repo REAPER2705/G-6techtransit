@@ -6,6 +6,7 @@ const Stop = require('../models/Stop');
 const StudentAssignment = require('../models/StudentAssignment');
 const { JWT_SECRET } = require('../config/constants');
 const { sendWelcomeEmail } = require('../utils/emailService');
+const { checkBusCapacity } = require('../utils/busCapacity');
 
 const SALT_ROUNDS = 10;
 
@@ -174,6 +175,19 @@ const registerUser = async (req, res) => {
     const existingEmail = await User.findOne({ email });
     if (existingEmail) {
       return res.status(409).json({ message: 'Email already registered' });
+    }
+
+    if (busId) {
+      const capCheck = await checkBusCapacity(busId);
+      if (!capCheck.allowed) {
+        return res.status(capCheck.status).json({
+          message: capCheck.message,
+          code: capCheck.code,
+          busName: capCheck.busName,
+          capacity: capCheck.capacity,
+          currentCount: capCheck.currentCount
+        });
+      }
     }
 
     // Password is auto-set to the roll number (username)

@@ -4,6 +4,7 @@ const StudentAssignment = require('../models/StudentAssignment');
 const { getCachedTripState } = require('../inMemory/activeTrips');
 const Route = require('../models/Route');
 const { notifyAssignmentUpdated } = require('../utils/socketEvents');
+const { checkBusCapacity } = require('../utils/busCapacity');
 
 // Improved fallback: works with both stopId and sequence number
 const fallbackEtaMs = async ({ trip, targetStopId, targetStopSeq }) => {
@@ -293,6 +294,17 @@ const updateMyAssignment = async (req, res) => {
 
     if (!busId) {
       return res.status(400).json({ message: 'Bus is required' });
+    }
+
+    const capCheck = await checkBusCapacity(busId, userId);
+    if (!capCheck.allowed) {
+      return res.status(capCheck.status).json({
+        message: capCheck.message,
+        code: capCheck.code,
+        busName: capCheck.busName,
+        capacity: capCheck.capacity,
+        currentCount: capCheck.currentCount
+      });
     }
 
     // Get bus with route info
